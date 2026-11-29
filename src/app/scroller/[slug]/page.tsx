@@ -41,7 +41,6 @@ export default async function ScrollerPage({ params }: PageProps) {
     <PackViews
       manifest={pack.manifest}
       items={pack.items.slice(0, visibleCount)}
-      allItems={pack.items}
       totalCount={pack.items.length}
       showAds={!loggedIn}
       adsenseClient={process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() || null}
