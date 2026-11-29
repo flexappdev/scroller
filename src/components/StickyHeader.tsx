@@ -32,6 +32,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import BrowseModal from "./BrowseModal";
+import { Logo } from "./Logo";
 
 import { APP_VERSION } from "@/lib/version";
 
@@ -239,10 +240,7 @@ export default function StickyHeader() {
           router.refresh();
         }}
       >
-        <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-[var(--accent)] text-white shadow-[0_0_28px_color-mix(in_oklch,var(--accent)_28%,transparent)]">
-          <span className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,.5),transparent_48%)]" />
-          <ScrollText className="relative h-[20px] w-[20px]" />
-        </span>
+        <Logo size={40} />
         <span className="hidden min-w-0 sm:block">
           <span className="scroller-display block text-[22px] font-black uppercase leading-none tracking-[-0.035em]">SCROLLER</span>
           <span
