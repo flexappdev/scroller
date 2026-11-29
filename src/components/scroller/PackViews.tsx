@@ -196,10 +196,13 @@ export default function PackViews(props: {
   const ads: Ads = showAds && adsenseClient && adsenseSlot ? { client: adsenseClient, slot: adsenseSlot } : null;
   const dark = manifest.theme !== "light";
   const [view, setViewState] = useState<PackView>("scroller");
-  // The page is static, so the view is read from ?view= in the browser.
+  // The page is static, so the view is chosen in the browser: ?view= wins; otherwise the device decides
+  // (phone → Scroller, tablet → Grid, laptop or desktop → Table). TV and 3D are picked by hand.
   useEffect(() => {
     const v = new URLSearchParams(location.search).get("view") as PackView | null;
     if (v && (views as readonly string[]).includes(v)) setViewState(v);
+    else if (innerWidth >= 1200) setViewState("table");
+    else if (innerWidth >= 768) setViewState("grid");
   }, [views]);
   const setView = useCallback((v: PackView) => {
     setViewState(v);
