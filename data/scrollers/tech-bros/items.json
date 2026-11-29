@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "001",
+    "title": "Jensen Huang",
+    "hook": "#1 · CEO, Nvidia",
+    "content": "Popularity score 100/100: 5,451,205 Wikipedia views in 30 days and 242 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 1,917,690) 100.0 × 0.6 + Hacker News 100.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 1,
+    "metrics": {
+      "score": 100,
+      "wikipedia_views_30d": 5451205,
+      "wikipedia_typical_30d": 1917690,
+      "wikipedia_peak_day": 1072168,
+      "wikipedia_trend_wow_pct": 2,
+      "news_articles_7d": 242,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Jensen_Huang/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Jensen%20Huang%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Jensen Huang, CEO of Nvidia, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "002",
+    "title": "Elon Musk",
+    "hook": "#2 · CEO, Tesla, SpaceX, xAI",
+    "content": "Popularity score 87/100: 714,673 Wikipedia views in 30 days and 71 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 710,970) 93.1 × 0.6 + Hacker News 77.9 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 21%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 2,
+    "metrics": {
+      "score": 87,
+      "wikipedia_views_30d": 714673,
+      "wikipedia_typical_30d": 710970,
+      "wikipedia_peak_day": 33195,
+      "wikipedia_trend_wow_pct": -21,
+      "news_articles_7d": 71,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Elon_Musk/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Elon%20Musk%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Elon Musk, CEO of Tesla, SpaceX, xAI, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "003",
+    "title": "Sam Altman",
+    "hook": "#3 · CEO, OpenAI",
+    "content": "Popularity score 83/100: 536,408 Wikipedia views in 30 days and 47 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 553,770) 91.4 × 0.6 + Hacker News 70.5 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 40%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 3,
+    "metrics": {
+      "score": 83,
+      "wikipedia_views_30d": 536408,
+      "wikipedia_typical_30d": 553770,
+      "wikipedia_peak_day": 29910,
+      "wikipedia_trend_wow_pct": -40,
+      "news_articles_7d": 47,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sam_Altman/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Sam%20Altman%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Sam Altman, CEO of OpenAI, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "004",
+    "title": "Dario Amodei",
+    "hook": "#4 · CEO, Anthropic",
+    "content": "Popularity score 76/100: 760,516 Wikipedia views in 30 days and 19 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 475,950) 90.4 × 0.6 + Hacker News 54.5 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 66%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 4,
+    "metrics": {
+      "score": 76,
+      "wikipedia_views_30d": 760516,
+      "wikipedia_typical_30d": 475950,
+      "wikipedia_peak_day": 167998,
+      "wikipedia_trend_wow_pct": -66,
+      "news_articles_7d": 19,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dario_Amodei/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Dario%20Amodei%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Dario Amodei, CEO of Anthropic, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "005",
+    "title": "Jeff Bezos",
+    "hook": "#5 · Founder, Amazon, Blue Origin",
+    "content": "Popularity score 71.9/100: 1,499,615 Wikipedia views in 30 days and 5 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 1,464,510) 98.1 × 0.6 + Hacker News 32.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 61%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 5,
+    "metrics": {
+      "score": 71.9,
+      "wikipedia_views_30d": 1499615,
+      "wikipedia_typical_30d": 1464510,
+      "wikipedia_peak_day": 93836,
+      "wikipedia_trend_wow_pct": -61,
+      "news_articles_7d": 5,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Jeff_Bezos/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Jeff%20Bezos%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Jeff Bezos, Founder of Amazon, Blue Origin, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "006",
+    "title": "Bill Gates",
+    "hook": "#6 · Co-founder, Microsoft",
+    "content": "Popularity score 70.8/100: 162,388 Wikipedia views in 30 days and 19 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 135,660) 81.7 × 0.6 + Hacker News 54.5 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 23%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 6,
+    "metrics": {
+      "score": 70.8,
+      "wikipedia_views_30d": 162388,
+      "wikipedia_typical_30d": 135660,
+      "wikipedia_peak_day": 18965,
+      "wikipedia_trend_wow_pct": -23,
+      "news_articles_7d": 19,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Bill_Gates/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Bill%20Gates%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Bill Gates, Co-founder of Microsoft, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "007",
+    "title": "Tim Cook",
+    "hook": "#7 · CEO, Apple",
+    "content": "Popularity score 64.8/100: 147,257 Wikipedia views in 30 days and 11 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 77,970) 77.9 × 0.6 + Hacker News 45.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 37%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 7,
+    "metrics": {
+      "score": 64.8,
+      "wikipedia_views_30d": 147257,
+      "wikipedia_typical_30d": 77970,
+      "wikipedia_peak_day": 38311,
+      "wikipedia_trend_wow_pct": -37,
+      "news_articles_7d": 11,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Cook"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Tim_Cook/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Tim%20Cook%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Tim Cook, CEO of Apple, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "008",
+    "title": "Larry Ellison",
+    "hook": "#8 · Co-founder, Oracle",
+    "content": "Popularity score 64.4/100: 201,113 Wikipedia views in 30 days and 7 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 143,640) 82.1 × 0.6 + Hacker News 37.9 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 25%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 8,
+    "metrics": {
+      "score": 64.4,
+      "wikipedia_views_30d": 201113,
+      "wikipedia_typical_30d": 143640,
+      "wikipedia_peak_day": 20158,
+      "wikipedia_trend_wow_pct": -25,
+      "news_articles_7d": 7,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Larry_Ellison/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Larry%20Ellison%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Larry Ellison, Co-founder of Oracle, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "009",
+    "title": "Mark Zuckerberg",
+    "hook": "#9 · CEO, Meta",
+    "content": "Popularity score 64/100: 180,248 Wikipedia views in 30 days and 6 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 164,670) 83.0 × 0.6 + Hacker News 35.4 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 9,
+    "metrics": {
+      "score": 64,
+      "wikipedia_views_30d": 180248,
+      "wikipedia_typical_30d": 164670,
+      "wikipedia_peak_day": 11238,
+      "wikipedia_trend_wow_pct": 1,
+      "news_articles_7d": 6,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Mark_Zuckerberg/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Mark%20Zuckerberg%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Mark Zuckerberg, CEO of Meta, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "010",
+    "title": "Peter Thiel",
+    "hook": "#10 · Investor, Founders Fund, Palantir",
+    "content": "Popularity score 62.7/100: 349,665 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 323,910) 87.7 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 43%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 10,
+    "metrics": {
+      "score": 62.7,
+      "wikipedia_views_30d": 349665,
+      "wikipedia_typical_30d": 323910,
+      "wikipedia_peak_day": 26631,
+      "wikipedia_trend_wow_pct": -43,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Peter_Thiel/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Peter%20Thiel%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Peter Thiel, Investor of Founders Fund, Palantir, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "011",
+    "title": "Yann LeCun",
+    "hook": "#11 · Researcher, NYU",
+    "content": "Popularity score 60.5/100: 30,644 Wikipedia views in 30 days and 11 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 27,660) 70.7 × 0.6 + Hacker News 45.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 38%.",
+    "tags": [
+      "Scientists"
+    ],
+    "rank": 11,
+    "metrics": {
+      "score": 60.5,
+      "wikipedia_views_30d": 30644,
+      "wikipedia_typical_30d": 27660,
+      "wikipedia_peak_day": 2348,
+      "wikipedia_trend_wow_pct": 38,
+      "news_articles_7d": 11,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yann_LeCun"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Yann_LeCun/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Yann%20LeCun%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Yann LeCun, Researcher of NYU, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "012",
+    "title": "Sam Bankman-Fried",
+    "hook": "#12 · Founder, FTX",
+    "content": "Popularity score 60.3/100: 645,108 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 182,280) 83.7 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 171%.",
+    "tags": [
+      "Crypto"
+    ],
+    "rank": 12,
+    "metrics": {
+      "score": 60.3,
+      "wikipedia_views_30d": 645108,
+      "wikipedia_typical_30d": 182280,
+      "wikipedia_peak_day": 74746,
+      "wikipedia_trend_wow_pct": 171,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sam_Bankman-Fried/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Sam%20Bankman-Fried%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Sam Bankman-Fried, Founder of FTX, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "013",
+    "title": "Geoffrey Hinton",
+    "hook": "#13 · Researcher, University of Toronto",
+    "content": "Popularity score 59.3/100: 99,481 Wikipedia views in 30 days and 4 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 95,460) 79.3 × 0.6 + Hacker News 29.3 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Scientists"
+    ],
+    "rank": 13,
+    "metrics": {
+      "score": 59.3,
+      "wikipedia_views_30d": 99481,
+      "wikipedia_typical_30d": 95460,
+      "wikipedia_peak_day": 6553,
+      "wikipedia_trend_wow_pct": -5,
+      "news_articles_7d": 4,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Geoffrey_Hinton/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Geoffrey%20Hinton%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Geoffrey Hinton, Researcher of University of Toronto, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "014",
+    "title": "Sergey Brin",
+    "hook": "#14 · Co-founder, Google",
+    "content": "Popularity score 59/100: 109,616 Wikipedia views in 30 days and 4 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 90,360) 78.9 × 0.6 + Hacker News 29.3 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 17%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 14,
+    "metrics": {
+      "score": 59,
+      "wikipedia_views_30d": 109616,
+      "wikipedia_typical_30d": 90360,
+      "wikipedia_peak_day": 9906,
+      "wikipedia_trend_wow_pct": -17,
+      "news_articles_7d": 4,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergey_Brin"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sergey_Brin/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Sergey%20Brin%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Sergey Brin, Co-founder of Google, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "015",
+    "title": "Demis Hassabis",
+    "hook": "#15 · CEO, Google DeepMind",
+    "content": "Popularity score 58.9/100: 65,149 Wikipedia views in 30 days and 5 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 62,850) 76.4 × 0.6 + Hacker News 32.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 23%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 15,
+    "metrics": {
+      "score": 58.9,
+      "wikipedia_views_30d": 65149,
+      "wikipedia_typical_30d": 62850,
+      "wikipedia_peak_day": 3851,
+      "wikipedia_trend_wow_pct": -23,
+      "news_articles_7d": 5,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Demis_Hassabis"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Demis_Hassabis/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Demis%20Hassabis%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Demis Hassabis, CEO of Google DeepMind, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "016",
+    "title": "Palmer Luckey",
+    "hook": "#16 · Founder, Anduril",
+    "content": "Popularity score 58.5/100: 244,291 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 115,770) 80.6 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 22%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 16,
+    "metrics": {
+      "score": 58.5,
+      "wikipedia_views_30d": 244291,
+      "wikipedia_typical_30d": 115770,
+      "wikipedia_peak_day": 25617,
+      "wikipedia_trend_wow_pct": 22,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palmer_Luckey"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Palmer_Luckey/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Palmer%20Luckey%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Palmer Luckey, Founder of Anduril, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "017",
+    "title": "Alexandr Wang",
+    "hook": "#17 · Chief AI Officer, Meta",
+    "content": "Popularity score 57.4/100: 108,047 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 89,070) 78.8 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 151%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 17,
+    "metrics": {
+      "score": 57.4,
+      "wikipedia_views_30d": 108047,
+      "wikipedia_typical_30d": 89070,
+      "wikipedia_peak_day": 12229,
+      "wikipedia_trend_wow_pct": 151,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alexandr_Wang/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Alexandr%20Wang%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Alexandr Wang, Chief AI Officer of Meta, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "018",
+    "title": "Lisa Su",
+    "hook": "#18 · CEO, AMD",
+    "content": "Popularity score 56.9/100: 664,510 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 270,930) 86.5 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 30%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 18,
+    "metrics": {
+      "score": 56.9,
+      "wikipedia_views_30d": 664510,
+      "wikipedia_typical_30d": 270930,
+      "wikipedia_peak_day": 136248,
+      "wikipedia_trend_wow_pct": -30,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lisa_Su"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lisa_Su/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Lisa%20Su%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Lisa Su, CEO of AMD, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "019",
+    "title": "Ilya Sutskever",
+    "hook": "#19 · Co-founder, Safe Superintelligence",
+    "content": "Popularity score 56.7/100: 95,266 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 76,500) 77.7 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 34%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 19,
+    "metrics": {
+      "score": 56.7,
+      "wikipedia_views_30d": 95266,
+      "wikipedia_typical_30d": 76500,
+      "wikipedia_peak_day": 9887,
+      "wikipedia_trend_wow_pct": -34,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ilya_Sutskever"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ilya_Sutskever/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Ilya%20Sutskever%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Ilya Sutskever, Co-founder of Safe Superintelligence, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "020",
+    "title": "Alex Karp",
+    "hook": "#20 · CEO, Palantir",
+    "content": "Popularity score 56.3/100: 137,998 Wikipedia views in 30 days and 2 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 114,210) 80.5 × 0.6 + Hacker News 20.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 30%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 20,
+    "metrics": {
+      "score": 56.3,
+      "wikipedia_views_30d": 137998,
+      "wikipedia_typical_30d": 114210,
+      "wikipedia_peak_day": 12659,
+      "wikipedia_trend_wow_pct": -30,
+      "news_articles_7d": 2,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Karp"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alex_Karp/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Alex%20Karp%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Alex Karp, CEO of Palantir, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "021",
+    "title": "Satya Nadella",
+    "hook": "#21 · CEO, Microsoft",
+    "content": "Popularity score 55.5/100: 79,112 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 56,430) 75.6 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 30%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 21,
+    "metrics": {
+      "score": 55.5,
+      "wikipedia_views_30d": 79112,
+      "wikipedia_typical_30d": 56430,
+      "wikipedia_peak_day": 15874,
+      "wikipedia_trend_wow_pct": -30,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Satya_Nadella/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Satya%20Nadella%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Satya Nadella, CEO of Microsoft, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "022",
+    "title": "Marc Andreessen",
+    "hook": "#22 · Investor, Andreessen Horowitz",
+    "content": "Popularity score 55.5/100: 39,365 Wikipedia views in 30 days and 4 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 38,100) 72.9 × 0.6 + Hacker News 29.3 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 14%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 22,
+    "metrics": {
+      "score": 55.5,
+      "wikipedia_views_30d": 39365,
+      "wikipedia_typical_30d": 38100,
+      "wikipedia_peak_day": 2840,
+      "wikipedia_trend_wow_pct": -14,
+      "news_articles_7d": 4,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marc_Andreessen"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Marc_Andreessen/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Marc%20Andreessen%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Marc Andreessen, Investor of Andreessen Horowitz, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "023",
+    "title": "Patrick Collison",
+    "hook": "#23 · CEO, Stripe",
+    "content": "Popularity score 55/100: 20,134 Wikipedia views in 30 days and 6 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 18,660) 68.0 × 0.6 + Hacker News 35.4 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 14%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 23,
+    "metrics": {
+      "score": 55,
+      "wikipedia_views_30d": 20134,
+      "wikipedia_typical_30d": 18660,
+      "wikipedia_peak_day": 1243,
+      "wikipedia_trend_wow_pct": 14,
+      "news_articles_7d": 6,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Collison"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Patrick_Collison/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Patrick%20Collison%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Patrick Collison, CEO of Stripe, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "024",
+    "title": "Mark Cuban",
+    "hook": "#24 · Investor, Cost Plus Drugs",
+    "content": "Popularity score 54.9/100: 88,483 Wikipedia views in 30 days and 2 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 81,270) 78.1 × 0.6 + Hacker News 20.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 8%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 24,
+    "metrics": {
+      "score": 54.9,
+      "wikipedia_views_30d": 88483,
+      "wikipedia_typical_30d": 81270,
+      "wikipedia_peak_day": 4834,
+      "wikipedia_trend_wow_pct": -8,
+      "news_articles_7d": 2,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Cuban"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Mark_Cuban/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Mark%20Cuban%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Mark Cuban, Investor of Cost Plus Drugs, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "025",
+    "title": "Changpeng Zhao",
+    "hook": "#25 · Founder, Binance",
+    "content": "Popularity score 54.9/100: 130,316 Wikipedia views in 30 days and 2 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 82,320) 78.2 × 0.6 + Hacker News 20.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 250%.",
+    "tags": [
+      "Crypto"
+    ],
+    "rank": 25,
+    "metrics": {
+      "score": 54.9,
+      "wikipedia_views_30d": 130316,
+      "wikipedia_typical_30d": 82320,
+      "wikipedia_peak_day": 25794,
+      "wikipedia_trend_wow_pct": 250,
+      "news_articles_7d": 2,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Changpeng_Zhao"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Changpeng_Zhao/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Changpeng%20Zhao%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Changpeng Zhao, Founder of Binance, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "026",
+    "title": "Jack Ma",
+    "hook": "#26 · Co-founder, Alibaba",
+    "content": "Popularity score 54.4/100: 47,263 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 43,470) 73.8 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 13%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 26,
+    "metrics": {
+      "score": 54.4,
+      "wikipedia_views_30d": 47263,
+      "wikipedia_typical_30d": 43470,
+      "wikipedia_peak_day": 2583,
+      "wikipedia_trend_wow_pct": 13,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Ma"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Jack_Ma/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Jack%20Ma%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Jack Ma, Co-founder of Alibaba, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "027",
+    "title": "Jack Dorsey",
+    "hook": "#27 · Co-founder, Block, Twitter",
+    "content": "Popularity score 54.1/100: 46,375 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 40,110) 73.3 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 43%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 27,
+    "metrics": {
+      "score": 54.1,
+      "wikipedia_views_30d": 46375,
+      "wikipedia_typical_30d": 40110,
+      "wikipedia_peak_day": 7941,
+      "wikipedia_trend_wow_pct": -43,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Dorsey"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Jack_Dorsey/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Jack%20Dorsey%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Jack Dorsey, Co-founder of Block, Twitter, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "028",
+    "title": "Andrej Karpathy",
+    "hook": "#28 · Founder, Eureka Labs",
+    "content": "Popularity score 53.7/100: 38,623 Wikipedia views in 30 days and 3 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 37,110) 72.7 × 0.6 + Hacker News 25.2 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Scientists"
+    ],
+    "rank": 28,
+    "metrics": {
+      "score": 53.7,
+      "wikipedia_views_30d": 38623,
+      "wikipedia_typical_30d": 37110,
+      "wikipedia_peak_day": 2142,
+      "wikipedia_trend_wow_pct": -1,
+      "news_articles_7d": 3,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Andrej_Karpathy/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Andrej%20Karpathy%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Andrej Karpathy, Founder of Eureka Labs, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "029",
+    "title": "Larry Page",
+    "hook": "#29 · Co-founder, Google",
+    "content": "Popularity score 52.3/100: 109,606 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 89,430) 78.8 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 11%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 29,
+    "metrics": {
+      "score": 52.3,
+      "wikipedia_views_30d": 109606,
+      "wikipedia_typical_30d": 89430,
+      "wikipedia_peak_day": 7962,
+      "wikipedia_trend_wow_pct": -11,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Page"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Larry_Page/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Larry%20Page%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Larry Page, Co-founder of Google, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "030",
+    "title": "Sundar Pichai",
+    "hook": "#30 · CEO, Alphabet",
+    "content": "Popularity score 51.7/100: 81,448 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 76,140) 77.7 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 7%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 30,
+    "metrics": {
+      "score": 51.7,
+      "wikipedia_views_30d": 81448,
+      "wikipedia_typical_30d": 76140,
+      "wikipedia_peak_day": 5052,
+      "wikipedia_trend_wow_pct": -7,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sundar_Pichai"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sundar_Pichai/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Sundar%20Pichai%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Sundar Pichai, CEO of Alphabet, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "031",
+    "title": "Michael Dell",
+    "hook": "#31 · Founder, Dell",
+    "content": "Popularity score 50.4/100: 58,074 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 56,640) 75.7 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 31,
+    "metrics": {
+      "score": 50.4,
+      "wikipedia_views_30d": 58074,
+      "wikipedia_typical_30d": 56640,
+      "wikipedia_peak_day": 2855,
+      "wikipedia_trend_wow_pct": -5,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Dell"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Michael_Dell/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Michael%20Dell%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Michael Dell, Founder of Dell, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "032",
+    "title": "Brian Armstrong",
+    "hook": "#32 · CEO, Coinbase",
+    "content": "Popularity score 50.4/100: 31,509 Wikipedia views in 30 days and 5 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 8,160) 62.3 × 0.6 + Hacker News 32.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 39%.",
+    "tags": [
+      "Crypto"
+    ],
+    "rank": 32,
+    "metrics": {
+      "score": 50.4,
+      "wikipedia_views_30d": 31509,
+      "wikipedia_typical_30d": 8160,
+      "wikipedia_peak_day": 10600,
+      "wikipedia_trend_wow_pct": -39,
+      "news_articles_7d": 5,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Brian_Armstrong_(businessman)/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Brian%20Armstrong%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Brian Armstrong, CEO of Coinbase, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "033",
+    "title": "Eric Schmidt",
+    "hook": "#33 · Former CEO, Google",
+    "content": "Popularity score 50.3/100: 69,659 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 55,230) 75.5 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 53%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 33,
+    "metrics": {
+      "score": 50.3,
+      "wikipedia_views_30d": 69659,
+      "wikipedia_typical_30d": 55230,
+      "wikipedia_peak_day": 9695,
+      "wikipedia_trend_wow_pct": -53,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Schmidt"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Eric_Schmidt/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Eric%20Schmidt%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Eric Schmidt, Former CEO of Google, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "034",
+    "title": "Steve Ballmer",
+    "hook": "#34 · Former CEO, Microsoft",
+    "content": "Popularity score 49.8/100: 52,378 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 48,750) 74.6 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 10%.",
+    "tags": [
+      "Legends"
+    ],
+    "rank": 34,
+    "metrics": {
+      "score": 49.8,
+      "wikipedia_views_30d": 52378,
+      "wikipedia_typical_30d": 48750,
+      "wikipedia_peak_day": 3930,
+      "wikipedia_trend_wow_pct": -10,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Ballmer"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Steve_Ballmer/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Steve%20Ballmer%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Steve Ballmer, Former CEO of Microsoft, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "035",
+    "title": "Mustafa Suleyman",
+    "hook": "#35 · CEO, Microsoft AI",
+    "content": "Popularity score 46.8/100: 24,286 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 23,580) 69.6 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 13%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 35,
+    "metrics": {
+      "score": 46.8,
+      "wikipedia_views_30d": 24286,
+      "wikipedia_typical_30d": 23580,
+      "wikipedia_peak_day": 1411,
+      "wikipedia_trend_wow_pct": 13,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Mustafa_Suleyman/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Mustafa%20Suleyman%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Mustafa Suleyman, CEO of Microsoft AI, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "036",
+    "title": "Andy Jassy",
+    "hook": "#36 · CEO, Amazon",
+    "content": "Popularity score 46.6/100: 31,527 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 22,470) 69.3 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 63%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 36,
+    "metrics": {
+      "score": 46.6,
+      "wikipedia_views_30d": 31527,
+      "wikipedia_typical_30d": 22470,
+      "wikipedia_peak_day": 5475,
+      "wikipedia_trend_wow_pct": -63,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andy_Jassy"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Andy_Jassy/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Andy%20Jassy%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Andy Jassy, CEO of Amazon, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "037",
+    "title": "Garry Tan",
+    "hook": "#37 · CEO, Y Combinator",
+    "content": "Popularity score 45.8/100: 10,649 Wikipedia views in 30 days and 2 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 9,030) 63.0 × 0.6 + Hacker News 20.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 54%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 37,
+    "metrics": {
+      "score": 45.8,
+      "wikipedia_views_30d": 10649,
+      "wikipedia_typical_30d": 9030,
+      "wikipedia_peak_day": 1098,
+      "wikipedia_trend_wow_pct": -54,
+      "news_articles_7d": 2,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garry_Tan"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Garry_Tan/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Garry%20Tan%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Garry Tan, CEO of Y Combinator, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "038",
+    "title": "Evan Spiegel",
+    "hook": "#38 · CEO, Snap",
+    "content": "Popularity score 45.1/100: 60,223 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 53,220) 75.2 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 38,
+    "metrics": {
+      "score": 45.1,
+      "wikipedia_views_30d": 60223,
+      "wikipedia_typical_30d": 53220,
+      "wikipedia_peak_day": 6201,
+      "wikipedia_trend_wow_pct": -3,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evan_Spiegel"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Evan_Spiegel/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Evan%20Spiegel%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Evan Spiegel, CEO of Snap, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "039",
+    "title": "Paul Graham",
+    "hook": "#39 · Co-founder, Y Combinator",
+    "content": "Popularity score 44.6/100: 14,092 Wikipedia views in 30 days and 1 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 13,950) 66.0 × 0.6 + Hacker News 12.6 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 11%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 39,
+    "metrics": {
+      "score": 44.6,
+      "wikipedia_views_30d": 14092,
+      "wikipedia_typical_30d": 13950,
+      "wikipedia_peak_day": 657,
+      "wikipedia_trend_wow_pct": -11,
+      "news_articles_7d": 1,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Graham_(programmer)"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Paul_Graham_(programmer)/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Paul%20Graham%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Paul Graham, Co-founder of Y Combinator, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "040",
+    "title": "Mira Murati",
+    "hook": "#40 · Founder, Thinking Machines Lab",
+    "content": "Popularity score 44.1/100: 54,611 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 41,010) 73.4 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 37%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 40,
+    "metrics": {
+      "score": 44.1,
+      "wikipedia_views_30d": 54611,
+      "wikipedia_typical_30d": 41010,
+      "wikipedia_peak_day": 6026,
+      "wikipedia_trend_wow_pct": -37,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mira_Murati"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Mira_Murati/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Mira%20Murati%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Mira Murati, Founder of Thinking Machines Lab, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "041",
+    "title": "Greg Brockman",
+    "hook": "#41 · President, OpenAI",
+    "content": "Popularity score 43.5/100: 49,136 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 36,300) 72.6 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 50%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 41,
+    "metrics": {
+      "score": 43.5,
+      "wikipedia_views_30d": 49136,
+      "wikipedia_typical_30d": 36300,
+      "wikipedia_peak_day": 5216,
+      "wikipedia_trend_wow_pct": -50,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greg_Brockman"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Greg_Brockman/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Greg%20Brockman%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Greg Brockman, President of OpenAI, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "042",
+    "title": "Masayoshi Son",
+    "hook": "#42 · CEO, SoftBank",
+    "content": "Popularity score 42.5/100: 29,182 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 28,500) 70.9 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 16%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 42,
+    "metrics": {
+      "score": 42.5,
+      "wikipedia_views_30d": 29182,
+      "wikipedia_typical_30d": 28500,
+      "wikipedia_peak_day": 1641,
+      "wikipedia_trend_wow_pct": -16,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Masayoshi_Son/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Masayoshi%20Son%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Masayoshi Son, CEO of SoftBank, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "043",
+    "title": "Reid Hoffman",
+    "hook": "#43 · Investor, Greylock, LinkedIn",
+    "content": "Popularity score 42.3/100: 35,632 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 27,090) 70.6 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 26%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 43,
+    "metrics": {
+      "score": 42.3,
+      "wikipedia_views_30d": 35632,
+      "wikipedia_typical_30d": 27090,
+      "wikipedia_peak_day": 5366,
+      "wikipedia_trend_wow_pct": -26,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reid_Hoffman"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Reid_Hoffman/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Reid%20Hoffman%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Reid Hoffman, Investor of Greylock, LinkedIn, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "044",
+    "title": "Fei-Fei Li",
+    "hook": "#44 · Founder, World Labs",
+    "content": "Popularity score 42/100: 26,789 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 24,780) 69.9 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 22%.",
+    "tags": [
+      "Scientists"
+    ],
+    "rank": 44,
+    "metrics": {
+      "score": 42,
+      "wikipedia_views_30d": 26789,
+      "wikipedia_typical_30d": 24780,
+      "wikipedia_peak_day": 1661,
+      "wikipedia_trend_wow_pct": -22,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Fei-Fei_Li/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Fei-Fei%20Li%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Fei-Fei Li, Founder of World Labs, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "045",
+    "title": "Travis Kalanick",
+    "hook": "#45 · Co-founder, Uber",
+    "content": "Popularity score 42/100: 36,905 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 24,720) 69.9 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 53%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 45,
+    "metrics": {
+      "score": 42,
+      "wikipedia_views_30d": 36905,
+      "wikipedia_typical_30d": 24720,
+      "wikipedia_peak_day": 4080,
+      "wikipedia_trend_wow_pct": -53,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travis_Kalanick"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Travis_Kalanick/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Travis%20Kalanick%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Travis Kalanick, Co-founder of Uber, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "046",
+    "title": "Chamath Palihapitiya",
+    "hook": "#46 · Investor, Social Capital",
+    "content": "Popularity score 41.9/100: 27,517 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 24,420) 69.8 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 12%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 46,
+    "metrics": {
+      "score": 41.9,
+      "wikipedia_views_30d": 27517,
+      "wikipedia_typical_30d": 24420,
+      "wikipedia_peak_day": 2061,
+      "wikipedia_trend_wow_pct": -12,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Chamath_Palihapitiya/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Chamath%20Palihapitiya%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Chamath Palihapitiya, Investor of Social Capital, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "047",
+    "title": "Vinod Khosla",
+    "hook": "#47 · Investor, Khosla Ventures",
+    "content": "Popularity score 41.8/100: 27,369 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 23,640) 69.6 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 46%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 47,
+    "metrics": {
+      "score": 41.8,
+      "wikipedia_views_30d": 27369,
+      "wikipedia_typical_30d": 23640,
+      "wikipedia_peak_day": 2907,
+      "wikipedia_trend_wow_pct": -46,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vinod_Khosla"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Vinod_Khosla/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Vinod%20Khosla%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Vinod Khosla, Investor of Khosla Ventures, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "048",
+    "title": "David Sacks",
+    "hook": "#48 · Investor, Craft Ventures",
+    "content": "Popularity score 41.3/100: 27,935 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 21,000) 68.8 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 17%.",
+    "tags": [
+      "Investors"
+    ],
+    "rank": 48,
+    "metrics": {
+      "score": 41.3,
+      "wikipedia_views_30d": 27935,
+      "wikipedia_typical_30d": 21000,
+      "wikipedia_peak_day": 2824,
+      "wikipedia_trend_wow_pct": -17,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Sacks"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/David_Sacks/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22David%20Sacks%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of David Sacks, Investor of Craft Ventures, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "049",
+    "title": "Brian Chesky",
+    "hook": "#49 · CEO, Airbnb",
+    "content": "Popularity score 40.1/100: 17,465 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 15,810) 66.8 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 11%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 49,
+    "metrics": {
+      "score": 40.1,
+      "wikipedia_views_30d": 17465,
+      "wikipedia_typical_30d": 15810,
+      "wikipedia_peak_day": 1720,
+      "wikipedia_trend_wow_pct": -11,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Chesky"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Brian_Chesky/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Brian%20Chesky%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Brian Chesky, CEO of Airbnb, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "050",
+    "title": "Daniel Ek",
+    "hook": "#50 · Founder, Spotify",
+    "content": "Popularity score 39.9/100: 15,387 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 15,120) 66.5 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: steady.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 50,
+    "metrics": {
+      "score": 39.9,
+      "wikipedia_views_30d": 15387,
+      "wikipedia_typical_30d": 15120,
+      "wikipedia_peak_day": 705,
+      "wikipedia_trend_wow_pct": 2,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Ek"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Daniel_Ek/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Daniel%20Ek%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Daniel Ek, Founder of Spotify, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "051",
+    "title": "Shou Zi Chew",
+    "hook": "#51 · CEO, TikTok",
+    "content": "Popularity score 39.6/100: 18,726 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 14,040) 66.0 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 53%.",
+    "tags": [
+      "Operators"
+    ],
+    "rank": 51,
+    "metrics": {
+      "score": 39.6,
+      "wikipedia_views_30d": 18726,
+      "wikipedia_typical_30d": 14040,
+      "wikipedia_peak_day": 1466,
+      "wikipedia_trend_wow_pct": -53,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shou_Zi_Chew"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Shou_Zi_Chew/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Shou%20Zi%20Chew%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Shou Zi Chew, CEO of TikTok, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "052",
+    "title": "Vitalik Buterin",
+    "hook": "#52 · Co-founder, Ethereum",
+    "content": "Popularity score 39.5/100: 21,854 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 13,560) 65.8 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 15%.",
+    "tags": [
+      "Crypto"
+    ],
+    "rank": 52,
+    "metrics": {
+      "score": 39.5,
+      "wikipedia_views_30d": 21854,
+      "wikipedia_typical_30d": 13560,
+      "wikipedia_peak_day": 4386,
+      "wikipedia_trend_wow_pct": -15,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vitalik_Buterin"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Vitalik_Buterin/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Vitalik%20Buterin%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Vitalik Buterin, Co-founder of Ethereum, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "053",
+    "title": "Liang Wenfeng",
+    "hook": "#53 · Founder, DeepSeek",
+    "content": "Popularity score 39.3/100: 16,187 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 13,140) 65.6 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 112%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 53,
+    "metrics": {
+      "score": 39.3,
+      "wikipedia_views_30d": 16187,
+      "wikipedia_typical_30d": 13140,
+      "wikipedia_peak_day": 2191,
+      "wikipedia_trend_wow_pct": 112,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Liang_Wenfeng/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Liang%20Wenfeng%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Liang Wenfeng, Founder of DeepSeek, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "054",
+    "title": "Arthur Mensch",
+    "hook": "#54 · CEO, Mistral AI",
+    "content": "Popularity score 37.7/100: 13,666 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 8,880) 62.8 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 37%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 54,
+    "metrics": {
+      "score": 37.7,
+      "wikipedia_views_30d": 13666,
+      "wikipedia_typical_30d": 8880,
+      "wikipedia_peak_day": 2013,
+      "wikipedia_trend_wow_pct": -37,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Mensch"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Arthur_Mensch/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Arthur%20Mensch%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Arthur Mensch, CEO of Mistral AI, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "055",
+    "title": "Lei Jun",
+    "hook": "#55 · CEO, Xiaomi",
+    "content": "Popularity score 36.5/100: 6,782 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 6,690) 60.9 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 22%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 55,
+    "metrics": {
+      "score": 36.5,
+      "wikipedia_views_30d": 6782,
+      "wikipedia_typical_30d": 6690,
+      "wikipedia_peak_day": 363,
+      "wikipedia_trend_wow_pct": 22,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lei_Jun"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lei_Jun/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Lei%20Jun%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Lei Jun, CEO of Xiaomi, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "056",
+    "title": "Aravind Srinivas",
+    "hook": "#56 · CEO, Perplexity",
+    "content": "Popularity score 36.4/100: 7,103 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 6,480) 60.7 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 32%.",
+    "tags": [
+      "AI"
+    ],
+    "rank": 56,
+    "metrics": {
+      "score": 36.4,
+      "wikipedia_views_30d": 7103,
+      "wikipedia_typical_30d": 6480,
+      "wikipedia_peak_day": 598,
+      "wikipedia_trend_wow_pct": -32,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Perplexity_AI"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Aravind_Srinivas/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Aravind%20Srinivas%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Aravind Srinivas, CEO of Perplexity, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "057",
+    "title": "Ren Zhengfei",
+    "hook": "#57 · Founder, Huawei",
+    "content": "Popularity score 36.2/100: 6,473 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 6,150) 60.3 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▲ 24%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 57,
+    "metrics": {
+      "score": 36.2,
+      "wikipedia_views_30d": 6473,
+      "wikipedia_typical_30d": 6150,
+      "wikipedia_peak_day": 492,
+      "wikipedia_trend_wow_pct": 24,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ren_Zhengfei"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ren_Zhengfei/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Ren%20Zhengfei%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Ren Zhengfei, Founder of Huawei, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  },
+  {
+    "id": "058",
+    "title": "Pony Ma",
+    "hook": "#58 · CEO, Tencent",
+    "content": "Popularity score 33.5/100: 3,489 Wikipedia views in 30 days and 0 Hacker News mentions in 7 days.",
+    "explanation": "Score = Wikipedia (typical day × 30: 3,240) 55.9 × 0.6 + Hacker News 0.0 × 0.4 (each log-scaled to the top figure). YouTube is not yet counted. Wikipedia week on week: ▼ 19%.",
+    "tags": [
+      "Builders"
+    ],
+    "rank": 58,
+    "metrics": {
+      "score": 33.5,
+      "wikipedia_views_30d": 3489,
+      "wikipedia_typical_30d": 3240,
+      "wikipedia_peak_day": 176,
+      "wikipedia_trend_wow_pct": -19,
+      "news_articles_7d": 0,
+      "youtube": null
+    },
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pony_Ma"
+      },
+      {
+        "title": "Wikipedia pageviews",
+        "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Pony_Ma/daily/2026103000/2026112800"
+      },
+      {
+        "title": "Hacker News mentions",
+        "url": "https://hn.algolia.com/?dateRange=pastWeek&query=%22Pony%20Ma%22&type=all"
+      }
+    ],
+    "image_prompt": "Stylised 3D collectible figurine bust of Pony Ma, CEO of Tencent, soft vinyl-toy proportions, clean studio lighting, plain #006699 backdrop, clearly a sculpted toy, not a photograph"
+  }
+]
