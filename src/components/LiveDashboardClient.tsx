@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ExternalLink, RefreshCw } from "lucide-react";
 import type { LiveDashboardSnapshot, LiveSiteSnapshot, LiveTask } from "@/lib/live-dashboard";
+import { withBase } from "@/lib/base-path";
 
 function relativeTime(value: string | null): string {
   if (!value) return "Unknown";
@@ -115,7 +116,7 @@ export default function LiveDashboardClient({ initial }: { initial: LiveDashboar
     setRefreshing(true);
     setError(null);
     try {
-      const response = await fetch("/api/live", { cache: "no-store" });
+      const response = await fetch(withBase("/api/live"), { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       setSnapshot((await response.json()) as LiveDashboardSnapshot);
     } catch (err) {

@@ -9,6 +9,7 @@ import AdSenseFeedCard from "./AdSenseFeedCard";
 import { Heart } from "lucide-react";
 import CardActions from "./CardActions";
 import { pushHistory, useLikesSaves } from "@/lib/likes-saves";
+import { withBase } from "@/lib/base-path";
 
 function mergeArticles(current: MediaiArticle[], incoming: MediaiArticle[]): MediaiArticle[] {
   const byId = new Map(current.map((item) => [item.id, { ...item, videoUrls: [...item.videoUrls] }]));
@@ -127,7 +128,7 @@ export default function MediaiFeed({
     setLoadingMore(true);
     try {
       const providerQuery = provider ? `&provider=${encodeURIComponent(provider)}` : "";
-      const response = await fetch(`/api/mediai?offset=${nextOffset}&limit=220${providerQuery}`);
+      const response = await fetch(withBase(`/api/mediai?offset=${nextOffset}&limit=220${providerQuery}`));
       if (!response.ok) return;
       const page = (await response.json()) as MediaiPage;
       setItems((current) => mergeArticles(current, shuffled(page.items)));

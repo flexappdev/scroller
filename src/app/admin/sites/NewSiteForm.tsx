@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
+import { withBase } from "@/lib/base-path";
 
 export function NewSiteForm() {
   const router = useRouter();
@@ -20,7 +21,7 @@ export function NewSiteForm() {
     }
     startTransition(async () => {
       try {
-        const res = await fetch("/api/admin/sites", {
+        const res = await fetch(withBase("/api/admin/sites"), {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ id, title, url }),

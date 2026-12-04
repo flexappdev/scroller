@@ -3,6 +3,7 @@
 import { Fragment } from "react";
 import type { ScrollerItem, ScrollerManifest } from "@/lib/scroller";
 import AdSenseFeedCard from "@/components/AdSenseFeedCard";
+import { withBase } from "@/lib/base-path";
 
 function isExternalUrl(url: string) {
   return /^https?:\/\//.test(url);
@@ -35,7 +36,7 @@ export default function ScrollerFeed({
       ].join(" ")}
     >
       <header className="fixed inset-x-0 top-0 z-20 flex items-center justify-between gap-4 border-b border-white/10 bg-black/40 px-4 py-3 text-sm backdrop-blur md:px-8">
-        <a href="/scroller" className="font-semibold tracking-tight">
+        <a href={withBase("/scroller")} className="font-semibold tracking-tight">
           {manifest.name}
         </a>
         <span className="text-xs text-white/60">{totalCount} cards</span>
