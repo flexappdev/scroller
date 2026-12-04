@@ -5,6 +5,7 @@ import PageBrowser from "@/components/PageBrowser";
 import ItemModal, { type ItemModalDetail } from "@/components/ItemModal";
 import type { Card as ScrollerCard } from "@/components/ScrollerFeed";
 import type { ImageItem } from "@/lib/scroll/images";
+import { withBase } from "@/lib/base-path";
 
 function humanBytes(n: number): string {
   if (!n) return "—";
@@ -35,7 +36,7 @@ export default function ImagesClient({
     if (!cursor || loading) return;
     setLoading(true);
     try {
-      const res = await fetch(`/api/scroll/images?cursor=${encodeURIComponent(cursor)}&limit=200`);
+      const res = await fetch(withBase(`/api/scroll/images?cursor=${encodeURIComponent(cursor)}&limit=200`));
       if (!res.ok) return;
       const data = (await res.json()) as { items: ImageItem[]; nextCursor: string | null };
       setItems((prev) => [...prev, ...data.items]);
