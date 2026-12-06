@@ -1,14 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
-import { LayoutGrid, Monitor, Smartphone, Tablet, type LucideIcon } from "lucide-react";
+import { AppWindow, Clapperboard, LayoutGrid, Monitor, Smartphone, Tablet, Workflow, type LucideIcon } from "lucide-react";
+import { AppView, DiagramView, EXTRA_CSS, MovieView } from "./ExtraViews";
 import type { DashboardSnapshot } from "@/lib/dashboard-data";
 import type { LiveSiteSnapshot } from "@/lib/live-dashboard";
 import { currentView, VIEWS, type DashboardView, type ViewChoice } from "@/lib/dashboard-view";
 
 const REFRESH_MS = 60_000;
-const VIEW_ICON: Record<DashboardView, LucideIcon> = { mobile: Smartphone, ipad: Tablet, desktop: Monitor, boxes: LayoutGrid };
-const VIEW_LABEL: Record<DashboardView, string> = { mobile: "Mobile", ipad: "iPad", desktop: "Desktop", boxes: "Boxes" };
+const VIEW_ICON: Record<DashboardView, LucideIcon> = { mobile: Smartphone, ipad: Tablet, desktop: Monitor, boxes: LayoutGrid, diagram: Workflow, movie: Clapperboard, app: AppWindow };
+const VIEW_LABEL: Record<DashboardView, string> = { mobile: "Mobile", ipad: "iPad", desktop: "Desktop", boxes: "Boxes", diagram: "Diagram", movie: "Movie", app: "App" };
 
 type Dot = "ok" | "warn" | "bad" | "unknown";
 type Box = { id: string; kind: string; label: string; detail: string; dot: Dot; href?: string };
@@ -110,7 +111,7 @@ export default function DashboardClient({ initial, base, choice }: { initial: Da
 
   return (
     <div className="sd-root" data-view={shown}>
-      <style>{CSS}</style>
+      <style>{CSS + EXTRA_CSS}</style>
       <div className="sd-spacer" aria-hidden="true" />
       <div className="sd-bar">
         <div className="sd-title">
@@ -130,7 +131,13 @@ export default function DashboardClient({ initial, base, choice }: { initial: Da
       </div>
 
       <main className="sd-main">
-        {shown === "boxes" ? (
+        {shown === "diagram" ? (
+          <DiagramView data={data} base={base} />
+        ) : shown === "movie" ? (
+          <MovieView data={data} base={base} />
+        ) : shown === "app" ? (
+          <AppView base={base} />
+        ) : shown === "boxes" ? (
           <section aria-label="Everything scroller owns">
             <p className="sd-note">{boxes.length} things · sites, repos, packs and tasks · refreshes every minute</p>
             <ul className="sd-boxes">

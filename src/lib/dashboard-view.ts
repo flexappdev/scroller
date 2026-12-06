@@ -1,6 +1,6 @@
 // The dashboard's views. Each has its own address (<base>/dashboard/<view>);
 // /dashboard with no view picks by screen width. Mirrors abc lib/master/view.ts.
-export const VIEWS = ["mobile", "ipad", "desktop", "boxes"] as const;
+export const VIEWS = ["mobile", "ipad", "desktop", "boxes", "diagram", "movie", "app"] as const;
 export type DashboardView = (typeof VIEWS)[number];
 export type ViewChoice = DashboardView | "auto";
 
