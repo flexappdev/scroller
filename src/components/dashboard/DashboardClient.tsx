@@ -124,6 +124,7 @@ export default function DashboardClient({ initial, base, choice }: { initial: Da
             return (
               <a key={v} href={`${base}/dashboard/${v}`} aria-current={v === shown ? "page" : undefined} aria-label={`${VIEW_LABEL[v]} view`} title={`${VIEW_LABEL[v]} view`}>
                 <Icon size={16} aria-hidden="true" />
+                <span className="sd-vlabel">{VIEW_LABEL[v]}</span>
               </a>
             );
           })}
@@ -240,7 +241,9 @@ html.dark .sd-root{--bg:#0f1216;--card:#171b21;--fg:#e8ebef;--muted:#98a2ae;--li
 .sd-title{font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sd-stale{color:var(--warn);font-size:12px}
 .sd-views{display:flex;gap:4px}
-.sd-views a{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;color:var(--muted);border:1px solid transparent}
+.sd-views a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:34px;height:34px;padding:0 8px;border-radius:8px;color:var(--muted);border:1px solid transparent;font-size:13px}
+.sd-vlabel{display:none}
+@media (min-width:1100px){.sd-vlabel{display:inline}}
 .sd-views a:hover{border-color:var(--line)}
 .sd-views a[aria-current=page]{color:var(--accent);border-color:var(--accent);background:var(--card)}
 .sd-main{max-width:1400px;margin:0 auto;padding:16px}
@@ -248,6 +251,8 @@ html.dark .sd-root{--bg:#0f1216;--card:#171b21;--fg:#e8ebef;--muted:#98a2ae;--li
 .sd-main ul{list-style:none;margin:0;padding:0}
 .sd-main a{color:inherit;text-decoration:none}
 .sd-main a:hover{color:var(--accent)}
+.sd-main a,.sd-main button{min-height:24px}
+.sd-list li>a,.sd-row a,.sd-note a,.sd-detail-panel a{display:inline-flex;align-items:center;min-height:24px}
 .sd-muted,.sd-note{color:var(--muted);font-size:12px}
 .sd-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .sd-stats li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column}

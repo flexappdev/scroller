@@ -120,7 +120,7 @@ html.dark .sd-root{--line-strong:#46505c}
 .sd-detail-panel p{margin:8px 0;color:var(--muted)}
 .sd-detail-panel a{color:var(--accent)}
 .sd-movie video{width:100%;max-height:calc(100svh - 260px);background:#000;border-radius:12px;display:block;margin-bottom:10px}
-.sd-movie button{all:unset;cursor:pointer;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sd-movie button{all:unset;cursor:pointer;min-height:24px;line-height:24px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sd-movie button:hover{color:var(--accent)}
 .sd-app iframe{width:100%;height:calc(100svh - 44px - 38px - 120px);border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .sd-app a{color:var(--accent)}
