@@ -9,6 +9,8 @@ const SECURITY_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
+  // The dev badge sits over the mm4 front-door footer.
+  devIndicators: false,
   async rewrites() {
     return [
       { source: "/top100/cinema", destination: "/top100/cinema/index.html" },
