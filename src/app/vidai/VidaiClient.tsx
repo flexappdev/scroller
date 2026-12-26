@@ -86,12 +86,12 @@ function Chip({ label, count, active, onClick }: { label: string; count: number;
 
 function Card({ item, channelLabel, eager, playing, onPlay }: { item: VidaiItem; channelLabel: string; eager: boolean; playing: boolean; onPlay: () => void }) {
   return (
-    <article data-video={item.youtubeId} className="flex h-full snap-start flex-col items-center justify-center gap-3 px-4 pb-3 md:flex-row md:gap-8">
+    <article data-video={item.youtubeId} className="flex h-full snap-start flex-col items-center justify-center gap-3 px-4 pb-3 lg:flex-row lg:gap-8">
       <div
         className={`relative overflow-hidden rounded-xl bg-black ${
           item.portrait
-            ? "aspect-[9/16] min-h-0 max-w-full flex-1 md:h-full md:flex-none"
-            : "aspect-video w-full shrink-0 md:w-[min(60vw,56rem)]"
+            ? "aspect-[9/16] min-h-0 max-w-full flex-1 lg:w-[min(50vw,calc((100svh-13rem)*9/16))] lg:flex-none"
+            : "aspect-video w-full shrink-0 lg:w-[min(60vw,56rem)]"
         }`}
       >
         {playing ? (
@@ -112,13 +112,13 @@ function Card({ item, channelLabel, eager, playing, onPlay }: { item: VidaiItem;
               loading={eager ? "eager" : "lazy"}
               className="h-full w-full object-cover"
             />
-            <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/70 text-white group-hover:bg-black/90">
-              <Play className="ml-1 h-7 w-7 fill-current" aria-hidden />
+            <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/70 group-hover:bg-black/90">
+              <Play className="ml-1 h-7 w-7" color="#fff" fill="#fff" aria-hidden />
             </span>
           </button>
         )}
       </div>
-      <div className="w-full max-w-md shrink-0 md:w-72 lg:w-96">
+      <div className="w-full max-w-md shrink-0 lg:w-80 xl:w-96">
         <p className="text-xs" style={{ color: "var(--foreground-muted)" }}>
           {channelLabel}, <time dateTime={item.published}>{DATE.format(new Date(item.published))}</time>
         </p>
