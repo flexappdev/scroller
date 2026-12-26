@@ -1,3 +1,4 @@
+import { isCheckedTopic } from "@/lib/checked-topics";
 import { tryGetDb } from "@/lib/mongo-admin";
 
 export type MediaiArticle = {
@@ -109,6 +110,7 @@ function groupAssets(assets: NormalizedAsset[]): MediaiArticle[] {
   const grouped = new Map<string, MediaiArticle>();
 
   for (const asset of assets) {
+    if (!isCheckedTopic(asset.topic)) continue;
     // Mediai can regenerate the same article under several asset IDs. One
     // topic card should expose every available variant without repeating the
     // article later in the feed.
