@@ -1,0 +1,41 @@
+name: VIDAI page check
+
+on:
+  pull_request:
+    paths:
+      - 'src/app/vidai/**'
+      - 'src/lib/vidai.ts'
+      - 'data/vidai/**'
+      - 'e2e/vidai-check.mjs'
+      - '.github/workflows/vidai-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Check the page in a browser
+        run: |
+          npm start > server.log 2>&1 &
+          curl -s --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://localhost:25000/vidai
+          node e2e/vidai-check.mjs http://localhost:25000
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vidai-shots
+          path: |
+            vidai-shots
+            server.log
+          retention-days: 7

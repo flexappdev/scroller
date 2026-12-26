@@ -9,6 +9,7 @@ const STATIC_PATHS = [
   { path: "/sites", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/apps", priority: 0.8, changeFrequency: "weekly" as const },
   { path: "/videos", priority: 0.8, changeFrequency: "weekly" as const },
+  { path: "/vidai", priority: 0.8, changeFrequency: "daily" as const },
   { path: "/github", priority: 0.7, changeFrequency: "daily" as const },
   { path: "/prompts", priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/funny", priority: 0.8, changeFrequency: "monthly" as const },
