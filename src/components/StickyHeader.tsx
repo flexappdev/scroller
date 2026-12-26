@@ -18,7 +18,6 @@ import {
   Layers3,
   LogIn,
   Radio,
-  Rocket,
   ScrollText,
   ShoppingBag,
   Shuffle,
@@ -35,7 +34,7 @@ import BrowseModal from "./BrowseModal";
 
 import { APP_VERSION } from "@/lib/version";
 
-type MenuName = "assets" | "gen" | "sort" | "view" | null;
+type MenuName = "assets" | "sort" | "view" | null;
 type SortKey = "random" | "ranked" | "alpha";
 type ViewKey = "scroll" | "grid" | "table";
 
@@ -86,40 +85,6 @@ const ASSET_GROUPS: Array<{ label: string; items: NavItem[] }> = [
       { href: "https://mediai-public.vercel.app", label: "Mediai studio", description: "Public generated-media surface", icon: Radio, external: true },
       { href: "https://github.com/flexappdev/scroller", label: "Source code", description: "Scroller repository on GitHub", icon: Github, external: true },
     ],
-  },
-];
-
-const PUBLISH_ITEMS: NavItem[] = [
-  {
-    href: "https://www.youtube.com/@mat-siems-production/search?query=gorai",
-    label: "Gorai",
-    description: "Persona videos on Siems Production",
-    icon: Rocket,
-    external: true,
-    priority: true,
-  },
-  {
-    href: "https://www.youtube.com/@mat-siems-production",
-    label: "Siems Production",
-    description: "Primary YouTube publishing channel",
-    icon: Film,
-    external: true,
-    priority: true,
-  },
-  {
-    href: "https://wikai.matsiems.com",
-    label: "WIKAI",
-    description: "Publish and read source articles",
-    icon: BookOpen,
-    external: true,
-    priority: true,
-  },
-  {
-    href: "https://mediai-public.vercel.app",
-    label: "Mediai",
-    description: "Review generated media before release",
-    icon: Radio,
-    external: true,
   },
 ];
 
@@ -313,22 +278,6 @@ export default function StickyHeader() {
           <span className="hidden lg:inline">Assets</span>
           <ChevronDown className={`hidden h-3 w-3 transition-transform lg:block ${open === "assets" ? "rotate-180" : ""}`} />
         </button>
-        <button
-          type="button"
-          onClick={() => setOpen((current) => (current === "gen" ? null : "gen"))}
-          aria-expanded={open === "gen"}
-          aria-label="Open generation destinations"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-black transition-transform hover:-translate-y-0.5"
-          style={{
-            borderColor: "color-mix(in oklch, var(--publish-accent) 55%, transparent)",
-            background: "color-mix(in oklch, var(--publish-accent) 16%, transparent)",
-            color: "var(--publish-accent)",
-          }}
-        >
-          <Sparkles className="h-4 w-4" />
-          <span className="hidden lg:inline">Gen</span>
-          <ChevronDown className={`hidden h-3 w-3 transition-transform lg:block ${open === "gen" ? "rotate-180" : ""}`} />
-        </button>
         <Link
           href="/about"
           className="hidden h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)] sm:flex"
@@ -361,10 +310,10 @@ export default function StickyHeader() {
           <div className="flex items-center justify-between px-2 pb-2 pt-1">
             <div>
               <p className="scroller-display text-[11px] font-black uppercase tracking-[-0.02em]">
-                {open === "assets" ? "Asset orbit" : open === "gen" ? "Gen destinations" : open === "sort" ? "Sort" : "View"}
+                {open === "assets" ? "Asset orbit" : open === "sort" ? "Sort" : "View"}
               </p>
               <p className="mt-1 text-[10px]" style={{ color: "var(--foreground-muted)" }}>
-                {open === "assets" ? "Every generated surface and store" : open === "gen" ? "Publish + generate surfaces" : open === "sort" ? "How to order this feed" : "How to lay it out"}
+                {open === "assets" ? "Every generated surface and store" : open === "sort" ? "How to order this feed" : "How to lay it out"}
               </p>
             </div>
             <button type="button" onClick={() => setOpen(null)} className="icon-btn" aria-label="Close navigation">
@@ -384,10 +333,6 @@ export default function StickyHeader() {
                   </div>
                 </section>
               ))}
-            </div>
-          ) : open === "gen" ? (
-            <div className="grid gap-1 sm:grid-cols-2">
-              {PUBLISH_ITEMS.map((item) => <NavItemLink key={item.href} item={item} onSelect={() => setOpen(null)} />)}
             </div>
           ) : open === "sort" ? (
             <div className="grid gap-1">
