@@ -1,6 +1,6 @@
 {
  "name": "VIDAI",
- "made": "2026-12-26T11:07:46Z",
+ "made": "2026-12-26T11:20:44Z",
  "channels": {
   "ai": "AI, explained",
   "gorai": "Gorai",
@@ -11,7 +11,8 @@
   "ideas": "Ideas and life",
   "world": "World and money",
   "selena": "Selena",
-  "wsl": "World Stats Live"
+  "wsl": "World Stats Live",
+  "explainers": "Explainers"
  },
  "items": [
   {
@@ -884,6 +885,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-sFTzh3Tu5U0",
+   "title": "The Claude Gold Mine",
+   "hook": "",
+   "youtube_id": "sFTzh3Tu5U0",
+   "url": "https://youtu.be/sFTzh3Tu5U0",
+   "poster": "https://i.ytimg.com/vi/sFTzh3Tu5U0/hqdefault.jpg",
+   "published": "2026-12-16T17:02:12Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-8aJhfrTZM00",
+   "title": "Claude Mythos Designs Quantum Circuits",
+   "hook": "",
+   "youtube_id": "8aJhfrTZM00",
+   "url": "https://youtu.be/8aJhfrTZM00",
+   "poster": "https://i.ytimg.com/vi/8aJhfrTZM00/hqdefault.jpg",
+   "published": "2026-12-16T17:02:03Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-c74QaTrGyr0",
+   "title": "An AI Breakthrough",
+   "hook": "",
+   "youtube_id": "c74QaTrGyr0",
+   "url": "https://youtu.be/c74QaTrGyr0",
+   "poster": "https://i.ytimg.com/vi/c74QaTrGyr0/hqdefault.jpg",
+   "published": "2026-12-16T17:01:56Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-9SsM_LdgbMY",
+   "title": "Claude Motion: Motion Graphics That Earn",
+   "hook": "",
+   "youtube_id": "9SsM_LdgbMY",
+   "url": "https://youtu.be/9SsM_LdgbMY",
+   "poster": "https://i.ytimg.com/vi/9SsM_LdgbMY/hqdefault.jpg",
+   "published": "2026-12-16T17:01:49Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-JGPPeNdmOG0",
+   "title": "The AI 3D Niche on YouTube",
+   "hook": "",
+   "youtube_id": "JGPPeNdmOG0",
+   "url": "https://youtu.be/JGPPeNdmOG0",
+   "poster": "https://i.ytimg.com/vi/JGPPeNdmOG0/hqdefault.jpg",
+   "published": "2026-12-16T17:01:42Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-O1tpQuyZfYw",
+   "title": "A Control Room for Skills",
+   "hook": "",
+   "youtube_id": "O1tpQuyZfYw",
+   "url": "https://youtu.be/O1tpQuyZfYw",
+   "poster": "https://i.ytimg.com/vi/O1tpQuyZfYw/hqdefault.jpg",
+   "published": "2026-12-16T17:01:36Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-UZ_Mhu_UZqo",
+   "title": "Making Money With SaaS in 2026",
+   "hook": "",
+   "youtube_id": "UZ_Mhu_UZqo",
+   "url": "https://youtu.be/UZ_Mhu_UZqo",
+   "poster": "https://i.ytimg.com/vi/UZ_Mhu_UZqo/hqdefault.jpg",
+   "published": "2026-12-16T17:01:29Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-00dQpeQdX78",
+   "title": "Claude Basics That Put You Ahead of Most",
+   "hook": "",
+   "youtube_id": "00dQpeQdX78",
+   "url": "https://youtu.be/00dQpeQdX78",
+   "poster": "https://i.ytimg.com/vi/00dQpeQdX78/hqdefault.jpg",
+   "published": "2026-12-16T17:01:20Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "x-unreal-engine-5-9",
    "title": "Unreal Engine 5.9 Puts AI Agents in the Editor | Gorai Explains",
    "hook": "Unreal Engine 5.9 connects AI coding agents to the editor, expands Python automation, adds text-driven animation and runs projects in a browser.",
@@ -969,6 +1058,94 @@
    "poster": "https://i.ytimg.com/vi/rCsihRUFYS4/hqdefault.jpg",
    "published": "2026-12-16T17:00:29Z",
    "channel": "ideas",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-IjPSR78XEno",
+   "title": "A Claude Skill for Leads",
+   "hook": "",
+   "youtube_id": "IjPSR78XEno",
+   "url": "https://youtu.be/IjPSR78XEno",
+   "poster": "https://i.ytimg.com/vi/IjPSR78XEno/hqdefault.jpg",
+   "published": "2026-12-15T17:02:46Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-RbJtqCJpzKc",
+   "title": "Can You Build Your Own Higgsfield?",
+   "hook": "",
+   "youtube_id": "RbJtqCJpzKc",
+   "url": "https://youtu.be/RbJtqCJpzKc",
+   "poster": "https://i.ytimg.com/vi/RbJtqCJpzKc/hqdefault.jpg",
+   "published": "2026-12-15T17:02:38Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-uoUtqyvaE3E",
+   "title": "Anthropic Mythos 5 and Google Quantum Computing",
+   "hook": "",
+   "youtube_id": "uoUtqyvaE3E",
+   "url": "https://youtu.be/uoUtqyvaE3E",
+   "poster": "https://i.ytimg.com/vi/uoUtqyvaE3E/hqdefault.jpg",
+   "published": "2026-12-15T17:02:30Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-xm6PRNcTxh4",
+   "title": "Use Claude Code Like the Top 1%",
+   "hook": "",
+   "youtube_id": "xm6PRNcTxh4",
+   "url": "https://youtu.be/xm6PRNcTxh4",
+   "poster": "https://i.ytimg.com/vi/xm6PRNcTxh4/hqdefault.jpg",
+   "published": "2026-12-15T17:02:22Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-WZN7stgmZJk",
+   "title": "MCP (Model Context Protocol), Clearly Explained",
+   "hook": "",
+   "youtube_id": "WZN7stgmZJk",
+   "url": "https://youtu.be/WZN7stgmZJk",
+   "poster": "https://i.ytimg.com/vi/WZN7stgmZJk/hqdefault.jpg",
+   "published": "2026-12-15T17:02:14Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-63MFPpypIyU",
+   "title": "The Rise of Anthropic",
+   "hook": "",
+   "youtube_id": "63MFPpypIyU",
+   "url": "https://youtu.be/63MFPpypIyU",
+   "poster": "https://i.ytimg.com/vi/63MFPpypIyU/hqdefault.jpg",
+   "published": "2026-12-15T17:02:05Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-HB-23L01wkM",
+   "title": "Matt Pocock's Skills",
+   "hook": "",
+   "youtube_id": "HB-23L01wkM",
+   "url": "https://youtu.be/HB-23L01wkM",
+   "poster": "https://i.ytimg.com/vi/HB-23L01wkM/hqdefault.jpg",
+   "published": "2026-12-15T17:01:56Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-f-3rVm2GwBA",
+   "title": "The Claude Agentic OS Standard",
+   "hook": "",
+   "youtube_id": "f-3rVm2GwBA",
+   "url": "https://youtu.be/f-3rVm2GwBA",
+   "poster": "https://i.ytimg.com/vi/f-3rVm2GwBA/hqdefault.jpg",
+   "published": "2026-12-15T17:01:48Z",
+   "channel": "explainers",
    "aspect": "9:16"
   },
   {
@@ -1060,6 +1237,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-oYazRJI37b4",
+   "title": "AI Products With Personality",
+   "hook": "",
+   "youtube_id": "oYazRJI37b4",
+   "url": "https://youtu.be/oYazRJI37b4",
+   "poster": "https://i.ytimg.com/vi/oYazRJI37b4/hqdefault.jpg",
+   "published": "2026-12-14T17:02:28Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-gDR3tDCI6kg",
+   "title": "An Anthropic Engineer's 4 Prompts You Need",
+   "hook": "",
+   "youtube_id": "gDR3tDCI6kg",
+   "url": "https://youtu.be/gDR3tDCI6kg",
+   "poster": "https://i.ytimg.com/vi/gDR3tDCI6kg/hqdefault.jpg",
+   "published": "2026-12-14T17:02:19Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ZhiG8HoAI5A",
+   "title": "Claude and Three.js",
+   "hook": "",
+   "youtube_id": "ZhiG8HoAI5A",
+   "url": "https://youtu.be/ZhiG8HoAI5A",
+   "poster": "https://i.ytimg.com/vi/ZhiG8HoAI5A/hqdefault.jpg",
+   "published": "2026-12-14T17:02:12Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-cwjLXn1OeCI",
+   "title": "Claude's Review.md System",
+   "hook": "",
+   "youtube_id": "cwjLXn1OeCI",
+   "url": "https://youtu.be/cwjLXn1OeCI",
+   "poster": "https://i.ytimg.com/vi/cwjLXn1OeCI/hqdefault.jpg",
+   "published": "2026-12-14T17:02:04Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-sotJzrWsUg0",
+   "title": "ChatGPT in Chrome",
+   "hook": "",
+   "youtube_id": "sotJzrWsUg0",
+   "url": "https://youtu.be/sotJzrWsUg0",
+   "poster": "https://i.ytimg.com/vi/sotJzrWsUg0/hqdefault.jpg",
+   "published": "2026-12-14T17:01:55Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-5Hu6tNnef3o",
+   "title": "The Latest Claude Concepts, Explained",
+   "hook": "",
+   "youtube_id": "5Hu6tNnef3o",
+   "url": "https://youtu.be/5Hu6tNnef3o",
+   "poster": "https://i.ytimg.com/vi/5Hu6tNnef3o/hqdefault.jpg",
+   "published": "2026-12-14T17:01:48Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-LAkNUrt0_Ag",
+   "title": "Archify: A Claude Skill for Interactive Diagrams",
+   "hook": "",
+   "youtube_id": "LAkNUrt0_Ag",
+   "url": "https://youtu.be/LAkNUrt0_Ag",
+   "poster": "https://i.ytimg.com/vi/LAkNUrt0_Ag/hqdefault.jpg",
+   "published": "2026-12-14T17:01:41Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-vIB-fcY032o",
+   "title": "The PHP Internet Crisis, and What It Warns Us",
+   "hook": "",
+   "youtube_id": "vIB-fcY032o",
+   "url": "https://youtu.be/vIB-fcY032o",
+   "poster": "https://i.ytimg.com/vi/vIB-fcY032o/hqdefault.jpg",
+   "published": "2026-12-14T17:01:32Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "empires-real-peak",
    "title": "How big did history's empires really get?",
    "hook": "Six empires at their estimated peak size, in millions of square kilometres: Napoleon's French Empire about 2 (1813), Roman about 5 (117), Ottoman just over 5 (1683), Soviet Union a",
@@ -1148,6 +1413,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-V0TOE-1szAY",
+   "title": "Build Your Own TV OS",
+   "hook": "",
+   "youtube_id": "V0TOE-1szAY",
+   "url": "https://youtu.be/V0TOE-1szAY",
+   "poster": "https://i.ytimg.com/vi/V0TOE-1szAY/hqdefault.jpg",
+   "published": "2026-12-13T19:06:30Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-Dss6Meo4fxQ",
+   "title": "How to Use Claude Duet",
+   "hook": "",
+   "youtube_id": "Dss6Meo4fxQ",
+   "url": "https://youtu.be/Dss6Meo4fxQ",
+   "poster": "https://i.ytimg.com/vi/Dss6Meo4fxQ/hqdefault.jpg",
+   "published": "2026-12-13T19:06:20Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-J8UukjByxe0",
+   "title": "What Anthropic Is Building Instead of Agents",
+   "hook": "",
+   "youtube_id": "J8UukjByxe0",
+   "url": "https://youtu.be/J8UukjByxe0",
+   "poster": "https://i.ytimg.com/vi/J8UukjByxe0/hqdefault.jpg",
+   "published": "2026-12-13T19:06:12Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ftWxE3zFNV4",
+   "title": "Claude 2.0",
+   "hook": "",
+   "youtube_id": "ftWxE3zFNV4",
+   "url": "https://youtu.be/ftWxE3zFNV4",
+   "poster": "https://i.ytimg.com/vi/ftWxE3zFNV4/hqdefault.jpg",
+   "published": "2026-12-13T19:05:59Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ohhIr6V7TOU",
+   "title": "The New Claude for Regular People",
+   "hook": "",
+   "youtube_id": "ohhIr6V7TOU",
+   "url": "https://youtu.be/ohhIr6V7TOU",
+   "poster": "https://i.ytimg.com/vi/ohhIr6V7TOU/hqdefault.jpg",
+   "published": "2026-12-13T19:05:52Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-8qgl6Gveh-w",
+   "title": "The Self-Improving Software Factory",
+   "hook": "",
+   "youtube_id": "8qgl6Gveh-w",
+   "url": "https://youtu.be/8qgl6Gveh-w",
+   "poster": "https://i.ytimg.com/vi/8qgl6Gveh-w/hqdefault.jpg",
+   "published": "2026-12-13T19:05:46Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-7C54wsd9iIE",
+   "title": "Claude Code: Beginner to Pro",
+   "hook": "",
+   "youtube_id": "7C54wsd9iIE",
+   "url": "https://youtu.be/7C54wsd9iIE",
+   "poster": "https://i.ytimg.com/vi/7C54wsd9iIE/hqdefault.jpg",
+   "published": "2026-12-13T19:05:38Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-6_GRg6yRHnE",
+   "title": "How to Build an Agent Harness",
+   "hook": "",
+   "youtube_id": "6_GRg6yRHnE",
+   "url": "https://youtu.be/6_GRg6yRHnE",
+   "poster": "https://i.ytimg.com/vi/6_GRg6yRHnE/hqdefault.jpg",
+   "published": "2026-12-13T19:05:32Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "four-checks-before-you-test",
    "title": "Four checks before you test AI-written code by hand",
    "hook": "Four checks one developer runs before testing AI-written code by hand: a short plan both you and the agent can read; a critical review pass to simplify; a separate reviewer agent w",
@@ -1222,6 +1575,94 @@
    "poster": "https://i.ytimg.com/vi/TuLWjDxXwJg/hqdefault.jpg",
    "published": "2026-12-13T19:04:50Z",
    "channel": "science",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-jA_use9fryc",
+   "title": "A Second Brain With Claude",
+   "hook": "",
+   "youtube_id": "jA_use9fryc",
+   "url": "https://youtu.be/jA_use9fryc",
+   "poster": "https://i.ytimg.com/vi/jA_use9fryc/hqdefault.jpg",
+   "published": "2026-12-11T17:02:04Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-69Nj2WUkbyI",
+   "title": "Anthropic's Finances",
+   "hook": "",
+   "youtube_id": "69Nj2WUkbyI",
+   "url": "https://youtu.be/69Nj2WUkbyI",
+   "poster": "https://i.ytimg.com/vi/69Nj2WUkbyI/hqdefault.jpg",
+   "published": "2026-12-11T17:01:55Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-E-CTUDb0D08",
+   "title": "Be More Productive With AI Agents",
+   "hook": "",
+   "youtube_id": "E-CTUDb0D08",
+   "url": "https://youtu.be/E-CTUDb0D08",
+   "poster": "https://i.ytimg.com/vi/E-CTUDb0D08/hqdefault.jpg",
+   "published": "2026-12-11T17:01:47Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-GwglBKv_iSA",
+   "title": "AI Agents for Normal People",
+   "hook": "",
+   "youtube_id": "GwglBKv_iSA",
+   "url": "https://youtu.be/GwglBKv_iSA",
+   "poster": "https://i.ytimg.com/vi/GwglBKv_iSA/hqdefault.jpg",
+   "published": "2026-12-11T17:01:40Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-of1OWc6FIHY",
+   "title": "Claude Mastery, Part 2",
+   "hook": "",
+   "youtube_id": "of1OWc6FIHY",
+   "url": "https://youtu.be/of1OWc6FIHY",
+   "poster": "https://i.ytimg.com/vi/of1OWc6FIHY/hqdefault.jpg",
+   "published": "2026-12-11T17:01:32Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ifRtFSIxuEI",
+   "title": "Claude's New Live Dashboards",
+   "hook": "",
+   "youtube_id": "ifRtFSIxuEI",
+   "url": "https://youtu.be/ifRtFSIxuEI",
+   "poster": "https://i.ytimg.com/vi/ifRtFSIxuEI/hqdefault.jpg",
+   "published": "2026-12-11T17:01:24Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-0pk5f2Y4pwI",
+   "title": "Dashboards Are Solved With Claude",
+   "hook": "",
+   "youtube_id": "0pk5f2Y4pwI",
+   "url": "https://youtu.be/0pk5f2Y4pwI",
+   "poster": "https://i.ytimg.com/vi/0pk5f2Y4pwI/hqdefault.jpg",
+   "published": "2026-12-11T17:01:17Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt--cmy-2Vd-E0",
+   "title": "A Claude Skill for Google Flow Explainer Videos",
+   "hook": "",
+   "youtube_id": "-cmy-2Vd-E0",
+   "url": "https://youtu.be/-cmy-2Vd-E0",
+   "poster": "https://i.ytimg.com/vi/-cmy-2Vd-E0/hqdefault.jpg",
+   "published": "2026-12-11T17:01:11Z",
+   "channel": "explainers",
    "aspect": "9:16"
   },
   {
@@ -1302,6 +1743,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-UotAwvUvQU4",
+   "title": "What Is Quantisation?",
+   "hook": "",
+   "youtube_id": "UotAwvUvQU4",
+   "url": "https://youtu.be/UotAwvUvQU4",
+   "poster": "https://i.ytimg.com/vi/UotAwvUvQU4/hqdefault.jpg",
+   "published": "2026-12-10T17:02:04Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-PhUrqTZGzfQ",
+   "title": "Building Anthropic",
+   "hook": "",
+   "youtube_id": "PhUrqTZGzfQ",
+   "url": "https://youtu.be/PhUrqTZGzfQ",
+   "poster": "https://i.ytimg.com/vi/PhUrqTZGzfQ/hqdefault.jpg",
+   "published": "2026-12-10T17:01:55Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-rfbDNfra8BE",
+   "title": "Build Agents With Claude Opus 5 and Managed Agents",
+   "hook": "",
+   "youtube_id": "rfbDNfra8BE",
+   "url": "https://youtu.be/rfbDNfra8BE",
+   "poster": "https://i.ytimg.com/vi/rfbDNfra8BE/hqdefault.jpg",
+   "published": "2026-12-10T17:01:47Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-Pj7eolR3zME",
+   "title": "Claude Skills for Designers",
+   "hook": "",
+   "youtube_id": "Pj7eolR3zME",
+   "url": "https://youtu.be/Pj7eolR3zME",
+   "poster": "https://i.ytimg.com/vi/Pj7eolR3zME/hqdefault.jpg",
+   "published": "2026-12-10T17:01:40Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-bma0joaL8t8",
+   "title": "A Life-Changing Way to Use Claude",
+   "hook": "",
+   "youtube_id": "bma0joaL8t8",
+   "url": "https://youtu.be/bma0joaL8t8",
+   "poster": "https://i.ytimg.com/vi/bma0joaL8t8/hqdefault.jpg",
+   "published": "2026-12-10T17:01:34Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-6BJ1K-8G-AQ",
+   "title": "The Wildest AI Chart in the World",
+   "hook": "",
+   "youtube_id": "6BJ1K-8G-AQ",
+   "url": "https://youtu.be/6BJ1K-8G-AQ",
+   "poster": "https://i.ytimg.com/vi/6BJ1K-8G-AQ/hqdefault.jpg",
+   "published": "2026-12-10T17:01:25Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-o1-wtnXhd9E",
+   "title": "Seedance 2.5: AI Video-to-Video Workflow",
+   "hook": "",
+   "youtube_id": "o1-wtnXhd9E",
+   "url": "https://youtu.be/o1-wtnXhd9E",
+   "poster": "https://i.ytimg.com/vi/o1-wtnXhd9E/hqdefault.jpg",
+   "published": "2026-12-10T17:01:17Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-S5ylyLrjBfo",
+   "title": "Claude Meetings",
+   "hook": "",
+   "youtube_id": "S5ylyLrjBfo",
+   "url": "https://youtu.be/S5ylyLrjBfo",
+   "poster": "https://i.ytimg.com/vi/S5ylyLrjBfo/hqdefault.jpg",
+   "published": "2026-12-10T17:01:09Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "imagenet-the-bet-on-data",
    "title": "ImageNet: the bet on data that started the deep learning boom",
    "hook": "Before 2012, AI research chased better algorithms.",
@@ -1379,6 +1908,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-y6UsiLYjlnk",
+   "title": "Anthropic's Code Mode",
+   "hook": "",
+   "youtube_id": "y6UsiLYjlnk",
+   "url": "https://youtu.be/y6UsiLYjlnk",
+   "poster": "https://i.ytimg.com/vi/y6UsiLYjlnk/hqdefault.jpg",
+   "published": "2026-12-09T17:02:08Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-5Sx0JRtuqf4",
+   "title": "New Rules for Claude Code",
+   "hook": "",
+   "youtube_id": "5Sx0JRtuqf4",
+   "url": "https://youtu.be/5Sx0JRtuqf4",
+   "poster": "https://i.ytimg.com/vi/5Sx0JRtuqf4/hqdefault.jpg",
+   "published": "2026-12-09T17:02:00Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-xhvB3WjaEHA",
+   "title": "Claude Code's Experimental Feature",
+   "hook": "",
+   "youtube_id": "xhvB3WjaEHA",
+   "url": "https://youtu.be/xhvB3WjaEHA",
+   "poster": "https://i.ytimg.com/vi/xhvB3WjaEHA/hqdefault.jpg",
+   "published": "2026-12-09T17:01:53Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-x2JBuwBoRY4",
+   "title": "MCP Client and Server Crash Course",
+   "hook": "",
+   "youtube_id": "x2JBuwBoRY4",
+   "url": "https://youtu.be/x2JBuwBoRY4",
+   "poster": "https://i.ytimg.com/vi/x2JBuwBoRY4/hqdefault.jpg",
+   "published": "2026-12-09T17:01:43Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-mzIQr4WyVPI",
+   "title": "Reverse-Engineer Any Video With a Claude Skill",
+   "hook": "",
+   "youtube_id": "mzIQr4WyVPI",
+   "url": "https://youtu.be/mzIQr4WyVPI",
+   "poster": "https://i.ytimg.com/vi/mzIQr4WyVPI/hqdefault.jpg",
+   "published": "2026-12-09T17:01:36Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-FcSfBknzcPw",
+   "title": "Nine New Claude Features Worth Learning Today",
+   "hook": "",
+   "youtube_id": "FcSfBknzcPw",
+   "url": "https://youtu.be/FcSfBknzcPw",
+   "poster": "https://i.ytimg.com/vi/FcSfBknzcPw/hqdefault.jpg",
+   "published": "2026-12-09T17:01:29Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-egVwmAQiG_Y",
+   "title": "Follow the Chips",
+   "hook": "",
+   "youtube_id": "egVwmAQiG_Y",
+   "url": "https://youtu.be/egVwmAQiG_Y",
+   "poster": "https://i.ytimg.com/vi/egVwmAQiG_Y/hqdefault.jpg",
+   "published": "2026-12-09T17:01:20Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-4uqSyTHfark",
+   "title": "The Exponential Time Hypothesis",
+   "hook": "",
+   "youtube_id": "4uqSyTHfark",
+   "url": "https://youtu.be/4uqSyTHfark",
+   "poster": "https://i.ytimg.com/vi/4uqSyTHfark/hqdefault.jpg",
+   "published": "2026-12-09T17:01:11Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "stress-and-ageing",
    "title": "Does stress really age you? What the evidence says",
    "hook": "The oldest person on record smoked for nearly a century.",
@@ -1453,6 +2070,94 @@
    "poster": "https://i.ytimg.com/vi/vF87AAmbfIc/hqdefault.jpg",
    "published": "2026-12-09T17:00:22Z",
    "channel": "ai",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-3AFekoZ3Fs8",
+   "title": "Why Agentic Engineers Are Leaving the Loop",
+   "hook": "",
+   "youtube_id": "3AFekoZ3Fs8",
+   "url": "https://youtu.be/3AFekoZ3Fs8",
+   "poster": "https://i.ytimg.com/vi/3AFekoZ3Fs8/hqdefault.jpg",
+   "published": "2026-12-08T17:05:06Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-tQlLkFZkidE",
+   "title": "The Rise of Systems Thinkers",
+   "hook": "",
+   "youtube_id": "tQlLkFZkidE",
+   "url": "https://youtu.be/tQlLkFZkidE",
+   "poster": "https://i.ytimg.com/vi/tQlLkFZkidE/hqdefault.jpg",
+   "published": "2026-12-08T17:04:42Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-EuymEZtPR4E",
+   "title": "Did Claude Replace the Browser?",
+   "hook": "",
+   "youtube_id": "EuymEZtPR4E",
+   "url": "https://youtu.be/EuymEZtPR4E",
+   "poster": "https://i.ytimg.com/vi/EuymEZtPR4E/hqdefault.jpg",
+   "published": "2026-12-08T17:04:12Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-1s3xvOTbyGc",
+   "title": "DeepSeek Strikes Again",
+   "hook": "",
+   "youtube_id": "1s3xvOTbyGc",
+   "url": "https://youtu.be/1s3xvOTbyGc",
+   "poster": "https://i.ytimg.com/vi/1s3xvOTbyGc/hqdefault.jpg",
+   "published": "2026-12-08T17:03:45Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-pnbUptEW-ik",
+   "title": "GPT-6 Astra Builds an Interactive Website",
+   "hook": "",
+   "youtube_id": "pnbUptEW-ik",
+   "url": "https://youtu.be/pnbUptEW-ik",
+   "poster": "https://i.ytimg.com/vi/pnbUptEW-ik/hqdefault.jpg",
+   "published": "2026-12-08T17:03:15Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-753LGACZVzU",
+   "title": "Gemini 4: World Simulation",
+   "hook": "",
+   "youtube_id": "753LGACZVzU",
+   "url": "https://youtu.be/753LGACZVzU",
+   "poster": "https://i.ytimg.com/vi/753LGACZVzU/hqdefault.jpg",
+   "published": "2026-12-08T17:02:47Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ZIfs1vscvq8",
+   "title": "Grok 5",
+   "hook": "",
+   "youtube_id": "ZIfs1vscvq8",
+   "url": "https://youtu.be/ZIfs1vscvq8",
+   "poster": "https://i.ytimg.com/vi/ZIfs1vscvq8/hqdefault.jpg",
+   "published": "2026-12-08T17:02:17Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-CX4TLXoA_f8",
+   "title": "The Biggest Opportunity in AI",
+   "hook": "",
+   "youtube_id": "CX4TLXoA_f8",
+   "url": "https://youtu.be/CX4TLXoA_f8",
+   "poster": "https://i.ytimg.com/vi/CX4TLXoA_f8/hqdefault.jpg",
+   "published": "2026-12-08T17:01:41Z",
+   "channel": "explainers",
    "aspect": "9:16"
   },
   {
@@ -1544,6 +2249,94 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-C3tRznP-55E",
+   "title": "A Step-by-Step AI Income Tutorial",
+   "hook": "",
+   "youtube_id": "C3tRznP-55E",
+   "url": "https://youtu.be/C3tRznP-55E",
+   "poster": "https://i.ytimg.com/vi/C3tRznP-55E/hqdefault.jpg",
+   "published": "2026-12-07T17:02:08Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-yESHgTGz6dY",
+   "title": "1,000 Hours of Making Money With Claude, in Minutes",
+   "hook": "",
+   "youtube_id": "yESHgTGz6dY",
+   "url": "https://youtu.be/yESHgTGz6dY",
+   "poster": "https://i.ytimg.com/vi/yESHgTGz6dY/hqdefault.jpg",
+   "published": "2026-12-07T17:01:59Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-EfG3X7Uzs9E",
+   "title": "Sundar Pichai on AI's Infinite Possibilities",
+   "hook": "",
+   "youtube_id": "EfG3X7Uzs9E",
+   "url": "https://youtu.be/EfG3X7Uzs9E",
+   "poster": "https://i.ytimg.com/vi/EfG3X7Uzs9E/hqdefault.jpg",
+   "published": "2026-12-07T17:01:52Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-FBKbPJlEEGI",
+   "title": "Chat Boxes Are AI's 1970s Terminal",
+   "hook": "",
+   "youtube_id": "FBKbPJlEEGI",
+   "url": "https://youtu.be/FBKbPJlEEGI",
+   "poster": "https://i.ytimg.com/vi/FBKbPJlEEGI/hqdefault.jpg",
+   "published": "2026-12-07T17:01:42Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-L-3YR0XBlyk",
+   "title": "Companies Are Spending 5x More on AI in 2026",
+   "hook": "",
+   "youtube_id": "L-3YR0XBlyk",
+   "url": "https://youtu.be/L-3YR0XBlyk",
+   "poster": "https://i.ytimg.com/vi/L-3YR0XBlyk/hqdefault.jpg",
+   "published": "2026-12-07T17:01:34Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-6eJ-u8jSE5c",
+   "title": "Could AI Agents Build a Trillion-Dollar Company?",
+   "hook": "",
+   "youtube_id": "6eJ-u8jSE5c",
+   "url": "https://youtu.be/6eJ-u8jSE5c",
+   "poster": "https://i.ytimg.com/vi/6eJ-u8jSE5c/hqdefault.jpg",
+   "published": "2026-12-07T17:01:26Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-8K6QIBgN97w",
+   "title": "Engineers' New Job Title",
+   "hook": "",
+   "youtube_id": "8K6QIBgN97w",
+   "url": "https://youtu.be/8K6QIBgN97w",
+   "poster": "https://i.ytimg.com/vi/8K6QIBgN97w/hqdefault.jpg",
+   "published": "2026-12-07T17:01:18Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-eyG1WXpXhG8",
+   "title": "Stop Using Claude Like It's 2024",
+   "hook": "",
+   "youtube_id": "eyG1WXpXhG8",
+   "url": "https://youtu.be/eyG1WXpXhG8",
+   "poster": "https://i.ytimg.com/vi/eyG1WXpXhG8/hqdefault.jpg",
+   "published": "2026-12-07T17:01:10Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "three-free-sound-tools",
    "title": "3 free ways to give AI-made video real sound",
    "hook": "Three free tools, each checked at its own site.",
@@ -1632,6 +2425,50 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-HlFUwbHK0fw",
+   "title": "Claude Code Makes Photorealistic Videos",
+   "hook": "",
+   "youtube_id": "HlFUwbHK0fw",
+   "url": "https://youtu.be/HlFUwbHK0fw",
+   "poster": "https://i.ytimg.com/vi/HlFUwbHK0fw/hqdefault.jpg",
+   "published": "2026-12-06T17:05:06Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-lMpH41iyPos",
+   "title": "How to Make Your Own AI Cartoon",
+   "hook": "",
+   "youtube_id": "lMpH41iyPos",
+   "url": "https://youtu.be/lMpH41iyPos",
+   "poster": "https://i.ytimg.com/vi/lMpH41iyPos/hqdefault.jpg",
+   "published": "2026-12-06T17:04:59Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-0D0mQuuPsQc",
+   "title": "AI Creates a World in Real Time",
+   "hook": "",
+   "youtube_id": "0D0mQuuPsQc",
+   "url": "https://youtu.be/0D0mQuuPsQc",
+   "poster": "https://i.ytimg.com/vi/0D0mQuuPsQc/hqdefault.jpg",
+   "published": "2026-12-06T17:04:51Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-_vyTPJZjFLY",
+   "title": "Mustafa Suleyman and the Future of Humanity",
+   "hook": "",
+   "youtube_id": "_vyTPJZjFLY",
+   "url": "https://youtu.be/_vyTPJZjFLY",
+   "poster": "https://i.ytimg.com/vi/_vyTPJZjFLY/hqdefault.jpg",
+   "published": "2026-12-06T17:04:44Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "sshx",
    "title": "Four Macs, six cables, one AI brain",
    "hook": "Four Macs wired into one AI brain with Thunderbolt 5 and RDMA in macOS Tahoe 26.2.",
@@ -1673,6 +2510,50 @@
    "poster": "https://i.ytimg.com/vi/412CRVshxOo/hqdefault.jpg",
    "published": "2026-12-06T17:04:20Z",
    "channel": "ai",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-UjkzcY2ToMI",
+   "title": "How Does AI Know So Much?",
+   "hook": "",
+   "youtube_id": "UjkzcY2ToMI",
+   "url": "https://youtu.be/UjkzcY2ToMI",
+   "poster": "https://i.ytimg.com/vi/UjkzcY2ToMI/hqdefault.jpg",
+   "published": "2026-12-05T17:01:39Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-gkilQvdjMzc",
+   "title": "Your Own Local Jarvis",
+   "hook": "",
+   "youtube_id": "gkilQvdjMzc",
+   "url": "https://youtu.be/gkilQvdjMzc",
+   "poster": "https://i.ytimg.com/vi/gkilQvdjMzc/hqdefault.jpg",
+   "published": "2026-12-05T17:01:30Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-43TXeJQNAqY",
+   "title": "Build a 3D World of Your House With AI",
+   "hook": "",
+   "youtube_id": "43TXeJQNAqY",
+   "url": "https://youtu.be/43TXeJQNAqY",
+   "poster": "https://i.ytimg.com/vi/43TXeJQNAqY/hqdefault.jpg",
+   "published": "2026-12-05T17:01:21Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-aFFvB6ZcKtQ",
+   "title": "Will AI Transform the World by 2030?",
+   "hook": "",
+   "youtube_id": "aFFvB6ZcKtQ",
+   "url": "https://youtu.be/aFFvB6ZcKtQ",
+   "poster": "https://i.ytimg.com/vi/aFFvB6ZcKtQ/hqdefault.jpg",
+   "published": "2026-12-05T17:01:13Z",
+   "channel": "explainers",
    "aspect": "9:16"
   },
   {
@@ -1720,6 +2601,50 @@
    "aspect": "9:16"
   },
   {
+   "id": "yt-7_Iah6bk8Mo",
+   "title": "Use AI Like the Top 0.1%",
+   "hook": "",
+   "youtube_id": "7_Iah6bk8Mo",
+   "url": "https://youtu.be/7_Iah6bk8Mo",
+   "poster": "https://i.ytimg.com/vi/7_Iah6bk8Mo/hqdefault.jpg",
+   "published": "2026-12-04T17:01:44Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-F3VzEnpbFG8",
+   "title": "Top 10 Claude AI Side Hustles",
+   "hook": "",
+   "youtube_id": "F3VzEnpbFG8",
+   "url": "https://youtu.be/F3VzEnpbFG8",
+   "poster": "https://i.ytimg.com/vi/F3VzEnpbFG8/hqdefault.jpg",
+   "published": "2026-12-04T17:01:37Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-LN69AEOsw9Q",
+   "title": "Every AI Business Ranked",
+   "hook": "",
+   "youtube_id": "LN69AEOsw9Q",
+   "url": "https://youtu.be/LN69AEOsw9Q",
+   "poster": "https://i.ytimg.com/vi/LN69AEOsw9Q/hqdefault.jpg",
+   "published": "2026-12-04T17:01:28Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt--GSnlGd5U9U",
+   "title": "Recursive Self-Improvement Is Coming Faster",
+   "hook": "",
+   "youtube_id": "-GSnlGd5U9U",
+   "url": "https://youtu.be/-GSnlGd5U9U",
+   "poster": "https://i.ytimg.com/vi/-GSnlGd5U9U/hqdefault.jpg",
+   "published": "2026-12-04T17:01:21Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
    "id": "ai-brain-fry",
    "title": "AI brain fry is real: what a 1,488-person study found",
    "hook": "Researchers at BCG and UC Riverside surveyed 1,488 US workers: 14% reported 'AI brain fry', marketing was highest at 26%, and intent to quit rose from 25% to 34% among those who ha",
@@ -1739,6 +2664,193 @@
    "poster": "https://i.ytimg.com/vi/WLbLMqnO6OA/hqdefault.jpg",
    "published": "2026-12-04T17:01:07Z",
    "channel": "ai",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-WtY3P1gLOao",
+   "title": "Yuval Noah Harari on Why Advanced Societies Fall for Mass Delusion",
+   "hook": "",
+   "youtube_id": "WtY3P1gLOao",
+   "url": "https://youtu.be/WtY3P1gLOao",
+   "poster": "https://i.ytimg.com/vi/WtY3P1gLOao/hqdefault.jpg",
+   "published": "2026-12-03T17:01:35Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-M5Md3JW7Wp0",
+   "title": "The New AI Job Nobody Can Explain",
+   "hook": "",
+   "youtube_id": "M5Md3JW7Wp0",
+   "url": "https://youtu.be/M5Md3JW7Wp0",
+   "poster": "https://i.ytimg.com/vi/M5Md3JW7Wp0/hqdefault.jpg",
+   "published": "2026-12-03T17:01:28Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-WbxhiA9fkZo",
+   "title": "Do We Already Have AGI, and Is It Conscious?",
+   "hook": "",
+   "youtube_id": "WbxhiA9fkZo",
+   "url": "https://youtu.be/WbxhiA9fkZo",
+   "poster": "https://i.ytimg.com/vi/WbxhiA9fkZo/hqdefault.jpg",
+   "published": "2026-12-03T17:01:19Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-rqYF0YnfFKk",
+   "title": "How AI Broke the Career Ladder",
+   "hook": "",
+   "youtube_id": "rqYF0YnfFKk",
+   "url": "https://youtu.be/rqYF0YnfFKk",
+   "poster": "https://i.ytimg.com/vi/rqYF0YnfFKk/hqdefault.jpg",
+   "published": "2026-12-03T17:01:11Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-nj3gLgWvKp4",
+   "title": "AI Panic on Wall Street",
+   "hook": "",
+   "youtube_id": "nj3gLgWvKp4",
+   "url": "https://youtu.be/nj3gLgWvKp4",
+   "poster": "https://i.ytimg.com/vi/nj3gLgWvKp4/hqdefault.jpg",
+   "published": "2026-12-03T17:01:03Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-zd8XPc38yu8",
+   "title": "The 'Godfather of AI' Issues a Warning",
+   "hook": "",
+   "youtube_id": "zd8XPc38yu8",
+   "url": "https://youtu.be/zd8XPc38yu8",
+   "poster": "https://i.ytimg.com/vi/zd8XPc38yu8/hqdefault.jpg",
+   "published": "2026-12-03T17:00:55Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-TfCzbXupGJE",
+   "title": "Close Your MacBook, Claude Code Keeps Building",
+   "hook": "",
+   "youtube_id": "TfCzbXupGJE",
+   "url": "https://youtu.be/TfCzbXupGJE",
+   "poster": "https://i.ytimg.com/vi/TfCzbXupGJE/hqdefault.jpg",
+   "published": "2026-12-02T17:00:46Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-hl3_QAss5-8",
+   "title": "Nietzsche's Three Steps to Real Freedom",
+   "hook": "",
+   "youtube_id": "hl3_QAss5-8",
+   "url": "https://youtu.be/hl3_QAss5-8",
+   "poster": "https://i.ytimg.com/vi/hl3_QAss5-8/hqdefault.jpg",
+   "published": "2026-12-02T17:00:39Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-uKbITs0A2Mg",
+   "title": "You Will Not Understand Your Own World",
+   "hook": "",
+   "youtube_id": "uKbITs0A2Mg",
+   "url": "https://youtu.be/uKbITs0A2Mg",
+   "poster": "https://i.ytimg.com/vi/uKbITs0A2Mg/hqdefault.jpg",
+   "published": "2026-12-02T17:00:33Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-5ZxsG-DgSko",
+   "title": "Claude's 10 Biggest Upgrades in Two Weeks",
+   "hook": "",
+   "youtube_id": "5ZxsG-DgSko",
+   "url": "https://youtu.be/5ZxsG-DgSko",
+   "poster": "https://i.ytimg.com/vi/5ZxsG-DgSko/hqdefault.jpg",
+   "published": "2026-12-02T17:00:26Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-lrdLezIqwKI",
+   "title": "Unlock Half Your GPU's Hidden AI Speed: A Claim Worth Testing (GPU Inference)",
+   "hook": "",
+   "youtube_id": "lrdLezIqwKI",
+   "url": "https://youtu.be/lrdLezIqwKI",
+   "poster": "https://i.ytimg.com/vi/lrdLezIqwKI/hqdefault.jpg",
+   "published": "2026-12-02T17:00:18Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-CLv5lZr_wd8",
+   "title": "Gemini 4 Neon's Tilting-Rotor Drone Takes the Lead From Fable 5.2 (AI Drone Showdown)",
+   "hook": "",
+   "youtube_id": "CLv5lZr_wd8",
+   "url": "https://youtu.be/CLv5lZr_wd8",
+   "poster": "https://i.ytimg.com/vi/CLv5lZr_wd8/hqdefault.jpg",
+   "published": "2026-12-02T17:00:11Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-1ek1LEtacMQ",
+   "title": "Stop Building AI Agents, Build Skills Instead: Anthropic's Own Engineers (Claude Skills)",
+   "hook": "",
+   "youtube_id": "1ek1LEtacMQ",
+   "url": "https://youtu.be/1ek1LEtacMQ",
+   "poster": "https://i.ytimg.com/vi/1ek1LEtacMQ/hqdefault.jpg",
+   "published": "2026-12-02T06:12:01Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-pGFGdzuepD4",
+   "title": "Anthropic Says It Trained Claude to Limit Some AI Acceleration",
+   "hook": "",
+   "youtube_id": "pGFGdzuepD4",
+   "url": "https://youtu.be/pGFGdzuepD4",
+   "poster": "https://i.ytimg.com/vi/pGFGdzuepD4/hqdefault.jpg",
+   "published": "2026-12-02T06:11:53Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-ZvKO2BuIGuc",
+   "title": "Early Testers Say a New Sonnet Beats Opus 5.5 With Less Reasoning",
+   "hook": "",
+   "youtube_id": "ZvKO2BuIGuc",
+   "url": "https://youtu.be/ZvKO2BuIGuc",
+   "poster": "https://i.ytimg.com/vi/ZvKO2BuIGuc/hqdefault.jpg",
+   "published": "2026-12-02T06:11:45Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-cByRrZS5ZEo",
+   "title": "Obsidian Connectors Let AI Agents Rename Notes Without Breaking Links (Obsidian)",
+   "hook": "",
+   "youtube_id": "cByRrZS5ZEo",
+   "url": "https://youtu.be/cByRrZS5ZEo",
+   "poster": "https://i.ytimg.com/vi/cByRrZS5ZEo/hqdefault.jpg",
+   "published": "2026-12-02T06:11:38Z",
+   "channel": "explainers",
+   "aspect": "9:16"
+  },
+  {
+   "id": "yt-WXV_Mf2t7Ck",
+   "title": "Claude Code Edits Whole Videos: Animations, Sound and Text Overlays (Claude Code)",
+   "hook": "",
+   "youtube_id": "WXV_Mf2t7Ck",
+   "url": "https://youtu.be/WXV_Mf2t7Ck",
+   "poster": "https://i.ytimg.com/vi/WXV_Mf2t7Ck/hqdefault.jpg",
+   "published": "2026-12-02T06:11:30Z",
+   "channel": "explainers",
    "aspect": "9:16"
   },
   {
