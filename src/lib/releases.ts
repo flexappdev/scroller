@@ -10,6 +10,7 @@ export const RELEASES: Release[] = [
     "bullets": [
       "Pictures arrive small first, then sharp: about 30 KB each on a phone instead of about 1.3 MB",
       "Home only draws the cards near you, so the page itself is far lighter",
+      "The feed list is kept for five minutes instead of being fetched again on each visit",
       "The same font and blue as AIOS on every page, and a dice as the logo",
       "A tagline and short description, from Wikipedia, under each title and in the details panel",
       "The total number of assets for whatever you've selected",
