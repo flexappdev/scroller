@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import Link from "next/link";
 import {
@@ -86,8 +87,7 @@ export default function DetailSidebar({
           so all five accordion rows stay above the fold on any viewport. */}
       <div className="border-b border-zinc-800 px-4 py-3 flex items-start gap-3">
         {item.image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={item.image} alt="" className="h-12 w-12 shrink-0 rounded-lg object-cover" />
+          <SmartImg src={item.image} alt="" className="h-12 w-12 shrink-0 rounded-lg object-cover" />
         )}
         <div className="min-w-0 flex-1">
           {item.subtitle && (
@@ -150,8 +150,7 @@ export default function DetailSidebar({
         >
           {item.image ? (
             <div className="space-y-2">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={item.image} alt={item.title} className="w-full rounded border border-zinc-800" />
+              <SmartImg size="full" src={item.image} alt={item.title} className="w-full rounded border border-zinc-800" />
               <a
                 href={item.image}
                 target="_blank"

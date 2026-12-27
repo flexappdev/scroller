@@ -45,14 +45,14 @@ const config: Config = {
           foreground: "hsl(var(--hsl-card-foreground))",
         },
         pink: {
-          400: "#f472b6",
-          500: "#ec4899",
-          600: "#db2777",
+          400: "#6db9de",
+          500: "#1d7fb0",
+          600: "#006699",
         },
       },
       fontFamily: {
-        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-        mono: ["JetBrains Mono", "ui-monospace", "SF Mono", "Menlo", "monospace"],
+        sans: ["var(--font-sans)"],
+        mono: ["var(--font-mono)"],
       },
       borderRadius: {
         lg: "var(--radius)",

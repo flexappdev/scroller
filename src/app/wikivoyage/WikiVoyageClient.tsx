@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
 import PageBrowser from "@/components/PageBrowser";
@@ -52,8 +53,7 @@ export default function WikiVoyageClient({ items }: { items: WikiCard[] }) {
               >
                 {w.thumbnail ? (
                   <div className="aspect-[16/9] bg-zinc-900 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={w.thumbnail} alt={w.title} className="w-full h-full object-cover" loading="lazy" />
+                    <SmartImg src={w.thumbnail} alt={w.title} className="w-full h-full object-cover" />
                   </div>
                 ) : null}
                 <div className="p-4">

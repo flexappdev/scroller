@@ -6,6 +6,9 @@ import { Search, LayoutGrid, List, Smartphone, ArrowDownAZ, Star, Shuffle, MoreH
 import ScrollerFeed, { type Card as ScrollerCard } from "./ScrollerFeed";
 import { useViewPrefs } from "./useViewPrefs";
 import { seededShuffle, type ViewMode, type SortMode } from "@/lib/scroll/view";
+import PageBrowserSkeleton from "./skeletons/PageBrowserSkeleton";
+import { Loader } from "./Loader";
+import { count, useShareAssetTotal } from "@/lib/asset-total";
 import { SCROLL_SOURCES } from "@/lib/scroll/sources";
 
 export type KindOption = { value: string; label: string };
@@ -71,11 +74,15 @@ export default function PageBrowser<T>({
     return seededShuffle(base, randomNonce);
   }, [q, items, sort, searchFields, alphaOf, rankOf, kindFilter, kindOf, randomNonce]);
 
+  const kindLabel = kindFilter === "all" ? null : kindOptions?.find((option) => option.value === kindFilter)?.label ?? kindFilter;
+  const selection = [q.trim() && `“${q.trim()}”`, kindLabel].filter(Boolean).join(" in ");
+  useShareAssetTotal({ total: filtered.length, label: selection ? `of ${count(items.length)} for ${selection}` : `asset${filtered.length === 1 ? "" : "s"}${hasMore ? " loaded" : ""}` });
+
   const supportsScroller = !!toScrollerCard;
   const effectiveView: ViewMode = view === "scroller" && !supportsScroller ? "grid" : view;
 
   if (!hydrated) {
-    return <div className="h-32" aria-hidden />;
+    return <PageBrowserSkeleton />;
   }
 
   function pickRandom() {
@@ -136,7 +143,7 @@ export default function PageBrowser<T>({
           </ToggleBtn>
         </div>
 
-        <span className="text-xs text-zinc-500 font-mono ml-auto">{filtered.length}/{items.length}</span>
+        <span className="ml-auto text-xs tabular-nums text-zinc-500">{filtered.length === items.length ? `${count(items.length)} assets${hasMore ? " loaded" : ""}` : `${count(filtered.length)} of ${count(items.length)} assets`}</span>
       </div>
 
       {filtered.length === 0 ? (
@@ -190,8 +197,7 @@ export default function PageBrowser<T>({
             disabled={loading}
             className="flex items-center gap-1.5 rounded-md border border-zinc-700 bg-zinc-900 px-4 py-2 text-xs text-zinc-200 hover:border-emerald-700/50 hover:text-emerald-400 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            <MoreHorizontal className="h-3.5 w-3.5" />
-            {loading ? "Loading…" : "Load 100 more"}
+            {loading ? <Loader label="Loading 100 more" className="text-xs" /> : <><MoreHorizontal className="h-3.5 w-3.5" /> Load 100 more</>}
           </button>
         </div>
       )}

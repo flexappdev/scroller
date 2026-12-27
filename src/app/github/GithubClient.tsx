@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import { Star as StarIcon, GitFork } from "lucide-react";
 import type { Star } from "@/lib/fetchers";
@@ -49,24 +50,20 @@ export default function GithubClient({ stars }: { stars: Star[] }) {
                   style={{ borderLeftWidth: 3, borderLeftColor: "#a78bfa" }}
                 >
                   <div className="aspect-[2/1] bg-zinc-900 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                    <SmartImg
                       src={ogImageFor(s.full_name)}
                       alt={s.full_name}
                       className="w-full h-full object-cover"
-                      loading="lazy"
-                      onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+                      hideOnError
                     />
                   </div>
                   <div className="p-4">
                     <div className="flex items-center gap-2 mb-2">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <SmartImg
                         src={avatarFor(owner)}
                         alt={owner}
                         className="h-6 w-6 rounded-full bg-zinc-800"
-                        loading="lazy"
-                        onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+                        hideOnError
                       />
                       <h3 className="truncate text-sm font-semibold text-zinc-100 group-hover:text-purple-300">{s.full_name}</h3>
                     </div>

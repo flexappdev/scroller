@@ -1,5 +1,10 @@
-export default function HomeLoading() {
-  // The home route is an immersive Mediai feed. Do not flash the legacy
-  // source-browser skeleton (or app chrome) while the first feed page loads.
-  return <div className="fixed inset-0 z-[99] bg-black" aria-label="Loading Mediai feed" />;
+import { Loader } from "@/components/Loader";
+
+// Shown inside the header and footer while any page without its own skeleton loads.
+export default function Loading() {
+  return (
+    <div className="flex min-h-[70dvh] items-center justify-center px-6">
+      <Loader label="Loading Scroller" className="text-base" />
+    </div>
+  );
 }

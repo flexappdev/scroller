@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState, useCallback } from "react";
 import PageBrowser from "@/components/PageBrowser";
 import ItemModal, { type ItemModalDetail } from "@/components/ItemModal";
@@ -106,8 +107,7 @@ export default function ImagesClient({
                 className="text-left rounded-lg border border-zinc-800/60 hover:border-cyan-700/50 bg-zinc-950/40 overflow-hidden transition-colors group"
               >
                 <div className="aspect-square bg-zinc-900 overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img.url} alt={img.title} className="w-full h-full object-cover" loading="lazy" />
+                  <SmartImg src={img.publicUrl} fallbackSrc={img.url} alt={img.title} className="w-full h-full object-cover" />
                 </div>
                 <div className="p-2">
                   <div className="text-[10px] uppercase tracking-wider text-zinc-500 font-mono truncate">
@@ -133,8 +133,7 @@ export default function ImagesClient({
                   className="w-full text-left flex items-center gap-3 rounded-md border border-zinc-800/60 hover:border-cyan-700/50 bg-zinc-950/40 px-3 py-2 transition-colors group"
                 >
                   <div className="h-12 w-12 shrink-0 overflow-hidden rounded bg-zinc-900">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={img.url} alt={img.title} className="h-full w-full object-cover" loading="lazy" />
+                    <SmartImg src={img.publicUrl} fallbackSrc={img.url} alt={img.title} className="h-full w-full object-cover" />
                   </div>
                   <div className="flex-1 min-w-0">
                     <h3 className="text-sm font-medium text-zinc-100 group-hover:text-cyan-300 truncate">{img.title}</h3>

@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Bookmark, BookOpen, ChevronDown, Heart, Monitor, Share2, Sparkles, X } from "lucide-react";
@@ -130,7 +131,7 @@ function FeedCard({ item, index, total, active, liked, saved, onOpen, onLike, on
   return (
     <section className="relative h-full w-full snap-start snap-always overflow-hidden bg-zinc-950" aria-label={`${item.sourceLabel}: ${item.title}`}>
       <div className="absolute inset-0" style={{ background: item.fallback }} />
-      {item.image && <img src={item.image} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" loading={active ? "eager" : "lazy"} onError={(event) => { event.currentTarget.style.display = "none"; }} />}
+      {item.image && <SmartImg src={item.image} alt="" size="full" priority={active} hideOnError className="absolute inset-0 h-full w-full object-cover" />}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.55)_0%,rgba(0,0,0,.06)_31%,rgba(0,0,0,.38)_58%,rgba(0,0,0,.96)_100%)]" />
       <button type="button" onClick={onOpen} className="absolute inset-0 z-[2] cursor-pointer" aria-label={`Open ${item.title}`} />
 

@@ -21,7 +21,7 @@ const CHANNELS: Record<ChannelId, ChannelProfile> = {
     id: "scroller",
     name: "Scroller",
     domain: "scroller.tv",
-    accent: "#ec4899",
+    accent: "#6db9de",
     tagline: "Mixed discovery. Controlled serendipity.",
   },
   wikai: {

@@ -44,7 +44,7 @@ export default function BrowseModal({ open, onClose }: { open: boolean; onClose:
         </button>
 
         <header className="px-6 py-5 border-b border-zinc-800 flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: "var(--accent)" }}>
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: "var(--brand)" }}>
             <Layers3 className="h-4 w-4 text-white" />
           </span>
           <div>

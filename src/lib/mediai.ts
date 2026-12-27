@@ -165,35 +165,7 @@ async function getMediaiSnapshotPage(offset: number, limit: number, provider?: s
   }
 }
 
-/**
- * Read Mediai's continuously-updated AIDB.media_baseline collection and
- * collapse the generated image + motion variants + narration into one
- * swipeable Wikipedia-topic card.
- *
- * Pagination is deliberately based on raw media rows rather than grouped
- * articles. A page boundary can therefore repeat an article; the client
- * merges repeated article IDs so no asset is lost.
- */
-export async function getMediaiPage({
-  offset = 0,
-  rawLimit = DEFAULT_RAW_PAGE,
-  provider = null,
-}: {
-  offset?: number;
-  rawLimit?: number;
-  provider?: string | null;
-} = {}): Promise<MediaiPage> {
-  const normalizedProvider = normalizeProvider(provider);
-  const db = await tryGetDb(DB_NAME);
-  if (!db) return getMediaiSnapshotPage(
-    Math.max(0, Math.floor(offset)),
-    Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit))),
-    normalizedProvider,
-  );
-
-  const safeOffset = Math.max(0, Math.floor(offset));
-  const safeLimit = Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit)));
-
+function assetQuery(normalizedProvider: string | null) {
   const usableAsset = {
     $or: [
       { url: { $type: "string", $ne: "" } },
@@ -222,7 +194,38 @@ export async function getMediaiPage({
       }
     : null;
 
-  const query = providerFilter ? { $and: [usableAsset, providerFilter] } : usableAsset;
+  return providerFilter ? { $and: [usableAsset, providerFilter] } : usableAsset;
+}
+
+/**
+ * Read Mediai's continuously-updated AIDB.media_baseline collection and
+ * collapse the generated image + motion variants + narration into one
+ * swipeable Wikipedia-topic card.
+ *
+ * Pagination is deliberately based on raw media rows rather than grouped
+ * articles. A page boundary can therefore repeat an article; the client
+ * merges repeated article IDs so no asset is lost.
+ */
+export async function getMediaiPage({
+  offset = 0,
+  rawLimit = DEFAULT_RAW_PAGE,
+  provider = null,
+}: {
+  offset?: number;
+  rawLimit?: number;
+  provider?: string | null;
+} = {}): Promise<MediaiPage> {
+  const normalizedProvider = normalizeProvider(provider);
+  const db = await tryGetDb(DB_NAME);
+  if (!db) return getMediaiSnapshotPage(
+    Math.max(0, Math.floor(offset)),
+    Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit))),
+    normalizedProvider,
+  );
+
+  const query = assetQuery(normalizedProvider);
+  const safeOffset = Math.max(0, Math.floor(offset));
+  const safeLimit = Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit)));
 
   const docs = await db
     .collection(COLLECTION)
@@ -240,4 +243,37 @@ export async function getMediaiPage({
     items: groupAssets(assets),
     nextOffset: docs.length === safeLimit ? safeOffset + docs.length : null,
   };
+}
+
+export type MediaiTotals = { total: number; image: number; video: number; audio: number };
+
+/** How many assets the whole selection holds, not just the ones loaded so far. */
+export async function getMediaiTotals(provider: string | null = null): Promise<MediaiTotals> {
+  const normalizedProvider = normalizeProvider(provider);
+  const totals: MediaiTotals = { total: 0, image: 0, video: 0, audio: 0 };
+  const add = (value: unknown, amount: number) => {
+    const kind = normalizeKind(value);
+    if (!kind) return;
+    totals[kind] += amount;
+    totals.total += amount;
+  };
+
+  const db = await tryGetDb(DB_NAME);
+  if (db) {
+    const rows = await db.collection(COLLECTION).aggregate<{ _id: unknown; n: number }>([
+      { $match: assetQuery(normalizedProvider) },
+      { $group: { _id: { $ifNull: ["$kind", { $ifNull: ["$type", "$media_type"] }] }, n: { $sum: 1 } } },
+    ], { maxTimeMS: 8000 }).toArray();
+    rows.forEach((row) => add(row._id, row.n));
+    return totals;
+  }
+
+  const response = await fetch(process.env.MEDIAI_SNAPSHOT_URL || "https://mediai-public.vercel.app/data.json", { next: { revalidate: 300 } });
+  if (!response.ok) return totals;
+  const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
+  for (const doc of snapshot.items ?? []) {
+    const asset = normalizeAsset(doc);
+    if (asset && (!normalizedProvider || asset.provider === normalizedProvider)) add(asset.kind, 1);
+  }
+  return totals;
 }
