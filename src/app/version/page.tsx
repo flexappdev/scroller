@@ -38,7 +38,7 @@ export default function VersionPage() {
         </p>
       </header>
 
-      <ol className="space-y-8">
+      <ol className="space-y-8 [overflow-wrap:anywhere]">
         {RELEASES.map((r) => (
           <li
             key={r.version}

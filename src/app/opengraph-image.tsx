@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { ICON_SVG, svgUrl } from "@/lib/icon-svg";
 
 export const alt = "Scroller — mobile-first vertical feed across videos, repos, prompts, apps, sites, wiki and images";
 export const size = { width: 1200, height: 630 };
@@ -21,23 +22,8 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div
-            style={{
-              width: 64,
-              height: 64,
-              borderRadius: 12,
-              background: "#0a0a0a",
-              border: "3px solid #6db9de",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 40,
-              color: "#6db9de",
-              fontWeight: 700,
-            }}
-          >
-            S
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="" width={64} height={64} src={svgUrl(ICON_SVG)} />
           <div style={{ fontSize: 32, fontWeight: 600, letterSpacing: -0.5 }}>Scroller</div>
         </div>
 
