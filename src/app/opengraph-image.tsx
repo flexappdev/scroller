@@ -11,7 +11,7 @@ export default function OpengraphImage() {
         style={{
           width: "100%",
           height: "100%",
-          background: "#0a0a0a",
+          background: "#181818",
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
@@ -27,12 +27,12 @@ export default function OpengraphImage() {
               height: 64,
               borderRadius: 12,
               background: "#0a0a0a",
-              border: "3px solid #10b981",
+              border: "3px solid #6db9de",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               fontSize: 40,
-              color: "#10b981",
+              color: "#6db9de",
               fontWeight: 700,
             }}
           >
@@ -51,10 +51,10 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 18, color: "#71717a", fontFamily: "monospace" }}>
-          <div>scroller-psi.vercel.app</div>
+          <div>scroller.tv</div>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <div style={{ display: "block", width: 10, height: 10, borderRadius: 5, background: "#10b981" }} />
-            v0.3.0
+            <div style={{ display: "block", width: 10, height: 10, borderRadius: 5, background: "#6db9de" }} />
+            Flex App Dev
           </div>
         </div>
       </div>

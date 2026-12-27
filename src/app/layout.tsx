@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { Suspense } from "react";
 import AppShell from "@/components/AppShell";
+import OpeningBar from "@/components/OpeningBar";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import AnalyticsBridge from "@/components/AnalyticsBridge";
 import { CONSENT_INIT } from "@/lib/consent";
@@ -39,7 +41,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0a0a0a",
+  themeColor: "#181818",
 };
 
 // FOUC-safe theme init — dark default (v3.0 wikai port).
@@ -60,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ) : null}
       </head>
       <body suppressHydrationWarning className="min-h-screen">
+        <Suspense fallback={null}><OpeningBar /></Suspense>
         <AppShell>{children}</AppShell>
         <GoogleAnalytics />
         <AnalyticsBridge />

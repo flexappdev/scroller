@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -157,13 +158,11 @@ function Tile({ item, onOpen }: { item: SiteItem; onOpen: () => void }) {
     >
       {item.thumbnail ? (
         <div className="aspect-[16/9] bg-zinc-900 overflow-hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <SmartImg
             src={item.thumbnail}
             alt={item.title}
             className="w-full h-full object-cover transition group-hover:scale-[1.02]"
-            loading="lazy"
-            onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+            hideOnError
           />
         </div>
       ) : null}

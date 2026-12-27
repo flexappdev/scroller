@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import { Copy, Check } from "lucide-react";
 import type { Prompt } from "@/lib/fetchers";
@@ -61,13 +62,11 @@ export default function PromptsClient({ prompts }: { prompts: Prompt[] }) {
                   className="text-left w-full"
                 >
                   <div className="aspect-[16/9] bg-zinc-900 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                    <SmartImg
                       src={imageForPrompt(p.act)}
                       alt={p.act}
                       className="w-full h-full object-cover"
-                      loading="lazy"
-                      onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+                      hideOnError
                     />
                   </div>
                   <div className="p-4">

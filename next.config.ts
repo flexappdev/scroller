@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    // Few sizes, kept for a month: every new size of a picture counts towards the Vercel allowance.
+    deviceSizes: [828, 1200],
+    imageSizes: [64, 256],
+    minimumCacheTTL: 2678400,
     remotePatterns: [
       { protocol: "https", hostname: "i.ytimg.com" },
       { protocol: "https", hostname: "yt3.ggpht.com" },

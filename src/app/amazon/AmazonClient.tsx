@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
 import PageBrowser from "@/components/PageBrowser";
@@ -58,8 +59,7 @@ export default function AmazonClient({ items, source }: { items: AmazonItem[]; s
               >
                 {it.image ? (
                   <div className="aspect-[4/3] bg-zinc-900 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={it.image} alt={it.title} className="w-full h-full object-cover" loading="lazy" />
+                    <SmartImg src={it.image} alt={it.title} className="w-full h-full object-cover" />
                   </div>
                 ) : null}
                 <div className="p-4">

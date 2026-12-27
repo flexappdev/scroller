@@ -33,6 +33,8 @@ import {
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import BrowseModal from "./BrowseModal";
 
+import Logo from "./Logo";
+import { count, useAssetTotal } from "@/lib/asset-total";
 import { APP_VERSION } from "@/lib/version";
 
 type MenuName = "assets" | "gen" | "sort" | "view" | null;
@@ -204,6 +206,7 @@ export default function StickyHeader() {
   const [browseOpen, setBrowseOpen] = useState(false);
   const wrapRef = useRef<HTMLElement>(null);
   const onHome = pathname === "/";
+  const assets = useAssetTotal();
 
   useEffect(() => setOpen(null), [pathname]);
 
@@ -239,32 +242,33 @@ export default function StickyHeader() {
           router.refresh();
         }}
       >
-        <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-[var(--accent)] text-white shadow-[0_0_28px_color-mix(in_oklch,var(--accent)_28%,transparent)]">
-          <span className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,.5),transparent_48%)]" />
-          <ScrollText className="relative h-[20px] w-[20px]" />
-        </span>
-        <span className="hidden min-w-0 sm:block">
-          <span className="scroller-display block text-[22px] font-black uppercase leading-none tracking-[-0.035em]">SCROLLER</span>
-          <span
-            className="mt-1 hidden text-[9px] font-semibold uppercase tracking-[0.16em] opacity-0 transition-opacity duration-150 group-hover:opacity-100 sm:block"
-            style={{ color: "var(--foreground-muted)" }}
-          >
-            one feed · every source
-          </span>
+        <Logo />
+        <span className="hidden min-w-0 flex-col justify-center md:flex" data-testid="wordmark">
+          <span className="text-[17px] font-bold leading-[20px]">Scroller</span>
+          <span className="whitespace-nowrap text-[11px] leading-[14px]" style={{ color: "var(--foreground-muted)" }}>One feed, every source</span>
         </span>
       </Link>
 
       <Link
         href="/version"
-        onClick={(e) => e.stopPropagation()}
-        className="hidden shrink-0 items-center gap-1 rounded-full border px-2 py-0.5 font-mono text-[10px] font-bold tabular-nums hover:text-[var(--accent)] sm:flex"
-        style={{ borderColor: "var(--border)", color: "var(--foreground-muted)" }}
+        className="hidden h-6 shrink-0 items-center rounded-full border px-2.5 text-xs font-semibold leading-none tabular-nums hover:text-[var(--accent)] sm:inline-flex"
+        style={{ borderColor: "var(--border-strong)", color: "var(--foreground-muted)" }}
         title="Version history"
       >
         v{APP_VERSION}
       </Link>
 
-      <span className="ml-1 hidden h-5 w-px sm:block" style={{ background: "var(--border)" }} />
+      {assets && (
+        <span
+          data-testid="asset-total"
+          title={assets.detail}
+          className="hidden h-6 min-w-0 items-center gap-1 rounded-full px-2.5 text-xs leading-none xl:inline-flex"
+          style={{ background: "var(--surface-hover)", color: "var(--foreground-muted)" }}
+        >
+          <b className="tabular-nums" style={{ color: "var(--foreground)" }}>{count(assets.total)}</b>
+          <span className="max-w-[16rem] truncate">{assets.label}</span>
+        </span>
+      )}
 
       <div className="ml-auto flex items-center gap-1.5">
         <button
@@ -360,7 +364,7 @@ export default function StickyHeader() {
         >
           <div className="flex items-center justify-between px-2 pb-2 pt-1">
             <div>
-              <p className="scroller-display text-[11px] font-black uppercase tracking-[-0.02em]">
+              <p className="text-sm font-bold">
                 {open === "assets" ? "Asset orbit" : open === "gen" ? "Gen destinations" : open === "sort" ? "Sort" : "View"}
               </p>
               <p className="mt-1 text-[10px]" style={{ color: "var(--foreground-muted)" }}>
