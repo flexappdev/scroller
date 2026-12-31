@@ -258,11 +258,16 @@ export default function StickyHeader() {
         <a
           href={AIOS_URL}
           data-testid="aios-back"
-          className="inline-flex h-7 shrink-0 items-center rounded-full border px-2.5 text-xs font-semibold leading-none hover:text-[var(--accent)]"
-          style={{ borderColor: "var(--border-strong)", color: "var(--foreground-muted)" }}
+          // The link is 44 px high and at least 44 px wide for touch; the pill inside stays 28 px.
+          className="group/aios inline-flex h-11 min-w-11 shrink-0 items-center justify-center"
           title="Back to AIOS"
         >
-          ← AIOS
+          <span
+            className="inline-flex h-7 items-center rounded-full border px-2.5 text-xs font-semibold leading-none group-hover/aios:text-[var(--accent)]"
+            style={{ borderColor: "var(--border-strong)", color: "var(--foreground-muted)" }}
+          >
+            ← AIOS
+          </span>
         </a>
       ) : null}
 
