@@ -1,4 +1,5 @@
 import { unstable_cache } from "next/cache";
+import { isCheckedTopic } from "@/lib/checked-topics";
 import { tryGetDb } from "@/lib/mongo-admin";
 
 export type MediaiArticle = {
@@ -110,6 +111,7 @@ function groupAssets(assets: NormalizedAsset[]): MediaiArticle[] {
   const grouped = new Map<string, MediaiArticle>();
 
   for (const asset of assets) {
+    if (!isCheckedTopic(asset.topic)) continue;
     // Mediai can regenerate the same article under several asset IDs. One
     // topic card should expose every available variant without repeating the
     // article later in the feed.
@@ -144,26 +146,55 @@ function groupAssets(assets: NormalizedAsset[]): MediaiArticle[] {
   return [...grouped.values()].sort((a, b) => b.updatedAt - a.updatedAt);
 }
 
-async function getMediaiSnapshotPage(offset: number, limit: number, provider?: string | null): Promise<MediaiPage> {
+const SNAPSHOT_TTL_MS = 5 * 60 * 1000;
+let snapshotCache: { at: number; assets: NormalizedAsset[] } | null = null;
+let snapshotLoading: Promise<NormalizedAsset[]> | null = null;
+
+/**
+ * The public snapshot is about 20 MB. Downloading and parsing it once per page of the feed ran a
+ * 1 GB server out of memory when the whole feed was paged. Keep one copy for five minutes, already
+ * cut down to the topics the feed may show, and share one download between requests that arrive
+ * together. A failed refresh serves the last good copy; with none, it throws, so a failure is never
+ * mistaken for the end of the feed.
+ */
+async function loadSnapshotAssets(): Promise<NormalizedAsset[]> {
+  if (snapshotCache && Date.now() - snapshotCache.at < SNAPSHOT_TTL_MS) return snapshotCache.assets;
+  if (snapshotLoading) return snapshotLoading;
   const snapshotUrl = process.env.MEDIAI_SNAPSHOT_URL || "https://mediai-public.vercel.app/data.json";
+  snapshotLoading = (async () => {
+    try {
+      const response = await fetch(snapshotUrl, { cache: "no-store" });
+      if (!response.ok) throw new Error(`snapshot answered ${response.status}`);
+      const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
+      const all = Array.isArray(snapshot.items) ? snapshot.items : [];
+      const assets = all
+        .map((doc) => normalizeAsset(doc))
+        .filter((asset): asset is NormalizedAsset => Boolean(asset))
+        // Hidden topics (real people) are dropped before paging, so no page comes back empty.
+        .filter((asset) => isCheckedTopic(asset.topic));
+      snapshotCache = { at: Date.now(), assets };
+      return assets;
+    } catch (error) {
+      console.warn("[mediai] public snapshot fallback failed", error);
+      if (snapshotCache) return snapshotCache.assets;
+      throw error;
+    }
+  })();
   try {
-    const response = await fetch(snapshotUrl, { cache: "no-store" });
-    if (!response.ok) return { items: [], nextOffset: null };
-    const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
-    const all = Array.isArray(snapshot.items) ? snapshot.items : [];
-    const allAssets = all
-      .map((doc) => normalizeAsset(doc))
-      .filter((asset): asset is NormalizedAsset => Boolean(asset))
-      .filter((asset) => !provider || asset.provider === normalizeProvider(provider));
-    const assets = allAssets.slice(offset, offset + limit);
-    return {
-      items: groupAssets(assets),
-      nextOffset: offset + assets.length < allAssets.length ? offset + assets.length : null,
-    };
-  } catch (error) {
-    console.warn("[mediai] public snapshot fallback failed", error);
-    return { items: [], nextOffset: null };
+    return await snapshotLoading;
+  } finally {
+    snapshotLoading = null;
   }
+}
+
+async function getMediaiSnapshotPage(offset: number, limit: number, provider?: string | null): Promise<MediaiPage> {
+  const wanted = provider ? normalizeProvider(provider) : null;
+  const allAssets = (await loadSnapshotAssets()).filter((asset) => !wanted || asset.provider === wanted);
+  const assets = allAssets.slice(offset, offset + limit);
+  return {
+    items: groupAssets(assets),
+    nextOffset: offset + assets.length < allAssets.length ? offset + assets.length : null,
+  };
 }
 
 function assetQuery(normalizedProvider: string | null) {
@@ -269,12 +300,9 @@ async function readMediaiTotals(provider: string | null): Promise<MediaiTotals> 
     return totals;
   }
 
-  const response = await fetch(process.env.MEDIAI_SNAPSHOT_URL || "https://mediai-public.vercel.app/data.json", { cache: "no-store" });
-  if (!response.ok) return totals;
-  const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
-  for (const doc of snapshot.items ?? []) {
-    const asset = normalizeAsset(doc);
-    if (asset && (!normalizedProvider || asset.provider === normalizedProvider)) add(asset.kind, 1);
+  // The kept copy already holds only what the feed can show: hidden topics (real people) are not counted.
+  for (const asset of await loadSnapshotAssets()) {
+    if (!normalizedProvider || asset.provider === normalizedProvider) add(asset.kind, 1);
   }
   return totals;
 }
@@ -284,15 +312,17 @@ async function readMediaiTotals(provider: string | null): Promise<MediaiTotals> 
 // An empty answer means something failed, so it is thrown, never kept.
 const keptPage = unstable_cache(async (offset: number, rawLimit: number, provider: string | null) => {
   const page = await readMediaiPage({ offset, rawLimit, provider });
-  if (!page.items.length) throw new Error("no Mediai items");
+  // An empty first page means something failed. A later page can be empty for a good reason: with
+  // the database, every asset on it may belong to a hidden topic, and the feed must carry on.
+  if (!page.items.length && offset === 0) throw new Error("no Mediai items");
   return page;
-}, ["mediai-page-1"], { revalidate: 300 });
+}, ["mediai-page-2"], { revalidate: 300 });
 
 const keptTotals = unstable_cache(async (provider: string | null) => {
   const totals = await readMediaiTotals(provider);
   if (!totals.total) throw new Error("no Mediai totals");
   return totals;
-}, ["mediai-totals-1"], { revalidate: 600 });
+}, ["mediai-totals-2"], { revalidate: 600 });
 
 export async function getMediaiPage({ offset = 0, rawLimit = DEFAULT_RAW_PAGE, provider = null }: { offset?: number; rawLimit?: number; provider?: string | null } = {}): Promise<MediaiPage> {
   try {

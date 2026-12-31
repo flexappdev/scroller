@@ -5,6 +5,7 @@ import {
   type _Object,
 } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
+import { isMediaiKey } from "@/lib/checked-topics";
 import { s3Client, S3_BUCKET, S3_REGION } from "@/lib/s3";
 
 const IMAGE_EXT = /\.(jpe?g|png|webp|gif|avif)$/i;
@@ -110,7 +111,7 @@ export async function getImageItems({
       }),
     );
     for (const obj of res.Contents ?? []) {
-      if (!obj.Key || !IMAGE_EXT.test(obj.Key)) continue;
+      if (!obj.Key || !IMAGE_EXT.test(obj.Key) || isMediaiKey(obj.Key)) continue;
       objects.push(obj);
       if (objects.length >= limit) break;
     }
@@ -138,7 +139,7 @@ export async function getImageItems({
  * wasn't in the listing window).
  */
 export async function getImageByKey(key: string): Promise<ImageItem | null> {
-  if (!key) return null;
+  if (!key || isMediaiKey(key)) return null;
   try {
     const head = await s3Client().send(
       new HeadObjectCommand({ Bucket: S3_BUCKET, Key: key }),
