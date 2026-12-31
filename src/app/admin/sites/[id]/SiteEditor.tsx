@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import type { SiteRow } from "@/lib/cms/sites";
+import { withBase } from "@/lib/base-path";
 
 const CATEGORIES = ["tech", "design", "travel", "news", "other"];
 const STATUSES = ["draft", "published"];
@@ -33,7 +34,7 @@ export function SiteEditor({ site }: { site: SiteRow }) {
     setSaved(false);
     startTransition(async () => {
       try {
-        const res = await fetch(`/api/admin/sites/${encodeURIComponent(site.id)}`, {
+        const res = await fetch(withBase(`/api/admin/sites/${encodeURIComponent(site.id)}`), {
           method: "PUT",
           headers: { "content-type": "application/json" },
           body: JSON.stringify(form),
@@ -56,7 +57,7 @@ export function SiteEditor({ site }: { site: SiteRow }) {
     setError("");
     startTransition(async () => {
       try {
-        const res = await fetch(`/api/admin/sites/${encodeURIComponent(site.id)}`, { method: "DELETE" });
+        const res = await fetch(withBase(`/api/admin/sites/${encodeURIComponent(site.id)}`), { method: "DELETE" });
         if (!res.ok) {
           const j = await res.json().catch(() => ({}));
           setError(j.error || `Failed (${res.status})`);

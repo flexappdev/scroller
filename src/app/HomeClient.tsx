@@ -11,6 +11,7 @@ import type { Card as ScrollerCard } from "@/components/ScrollerFeed";
 import { toModalDetail, cardItemId } from "@/components/ScrollerFeed";
 import { imageFor, gradientFor } from "@/lib/scroll/card-images";
 import type { WikiCard } from "@/lib/fetchers";
+import { withBase } from "@/lib/base-path";
 
 const KIND_LABELS: Record<string, string> = {
   video: "Videos",
@@ -80,7 +81,7 @@ export default function HomeClient({
     if (!imageCursor || loadingMore) return;
     setLoadingMore(true);
     try {
-      const res = await fetch(`/api/scroll/images?cursor=${encodeURIComponent(imageCursor)}&limit=100`);
+      const res = await fetch(withBase(`/api/scroll/images?cursor=${encodeURIComponent(imageCursor)}&limit=100`));
       if (!res.ok) return;
       const j = (await res.json()) as { items: { id: string; key: string; url: string; title: string; size: number }[]; nextCursor: string | null };
       const more: ScrollerCard[] = j.items.map((it) => ({ kind: "image", id: it.id, key: it.key, url: it.url, title: it.title, size: it.size }));

@@ -8,7 +8,14 @@ const SECURITY_HEADERS = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
+// Behind the mm4 front door the app is served under /scroller. Setting SCROLLER_BASE_PATH=/scroller
+// (with the front door's "keep": true for scroller) makes server and browser agree on the path, so
+// usePathname, links and redirects line up. Unset everywhere else, including Vercel: no change.
+const basePath = /^\/[a-z0-9-]+$/.test(process.env.SCROLLER_BASE_PATH ?? "") ? process.env.SCROLLER_BASE_PATH : undefined;
+
 const nextConfig: NextConfig = {
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath ?? "" },
   async rewrites() {
     return [
       { source: "/top100/cinema", destination: "/top100/cinema/index.html" },

@@ -14,6 +14,7 @@ import {
   Globe,
 } from "lucide-react";
 import type { WikiCard } from "@/lib/fetchers";
+import { withBase } from "@/lib/base-path";
 
 const INITIAL_TARGET = 30;
 const APPEND_BATCH = 8;
@@ -77,7 +78,7 @@ export default function MobileWikiScroll({ initial }: { initial: WikiCard[] }) {
     if (appending) return;
     setAppending(true);
     try {
-      const res = await fetch(`/api/wiki/scroll?n=${APPEND_BATCH}`, { cache: "no-store" });
+      const res = await fetch(withBase(`/api/wiki/scroll?n=${APPEND_BATCH}`), { cache: "no-store" });
       if (!res.ok) return;
       const j = (await res.json()) as { items: WikiCard[] };
       const fresh = j.items.filter((a) => !seenIds.current.has(a.id));
