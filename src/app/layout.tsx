@@ -51,6 +51,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
+        {/* Scroller is its own full screen (fixed inset-0 feed, its own header and menu). Behind the
+            mm4 front door the shared ABC bars covered the category row and the menu labels, so opt
+            out of them. The tag does nothing anywhere else. */}
+        <meta name="abc-bar" content="off" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
         <script dangerouslySetInnerHTML={{ __html: CONSENT_INIT }} />
         {ADSENSE_CLIENT ? (
