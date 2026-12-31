@@ -170,7 +170,7 @@ async function loadSnapshotAssets(): Promise<NormalizedAsset[]> {
       const assets = all
         .map((doc) => normalizeAsset(doc))
         .filter((asset): asset is NormalizedAsset => Boolean(asset))
-        // Hidden topics (real people) are dropped before paging, so no page comes back empty.
+        // Hidden topics (real people, explicit) are dropped before paging, so no page comes back empty.
         .filter((asset) => isCheckedTopic(asset.topic));
       snapshotCache = { at: Date.now(), assets };
       return assets;
@@ -300,7 +300,7 @@ async function readMediaiTotals(provider: string | null): Promise<MediaiTotals> 
     return totals;
   }
 
-  // The kept copy already holds only what the feed can show: hidden topics (real people) are not counted.
+  // The kept copy already holds only what the feed can show: hidden topics (real people, explicit) are not counted.
   for (const asset of await loadSnapshotAssets()) {
     if (!normalizedProvider || asset.provider === normalizedProvider) add(asset.kind, 1);
   }
@@ -316,13 +316,13 @@ const keptPage = unstable_cache(async (offset: number, rawLimit: number, provide
   // the database, every asset on it may belong to a hidden topic, and the feed must carry on.
   if (!page.items.length && offset === 0) throw new Error("no Mediai items");
   return page;
-}, ["mediai-page-2"], { revalidate: 300 });
+}, ["mediai-page-3"], { revalidate: 300 });
 
 const keptTotals = unstable_cache(async (provider: string | null) => {
   const totals = await readMediaiTotals(provider);
   if (!totals.total) throw new Error("no Mediai totals");
   return totals;
-}, ["mediai-totals-2"], { revalidate: 600 });
+}, ["mediai-totals-3"], { revalidate: 600 });
 
 export async function getMediaiPage({ offset = 0, rawLimit = DEFAULT_RAW_PAGE, provider = null }: { offset?: number; rawLimit?: number; provider?: string | null } = {}): Promise<MediaiPage> {
   try {
