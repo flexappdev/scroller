@@ -233,13 +233,13 @@ export default function StickyHeader() {
   return (
     <header
       ref={wrapRef}
-      className="fixed right-0 top-0 z-50 flex h-14 items-center gap-2 px-2.5 chrome-glass-top sm:px-4"
+      className="fixed right-0 top-0 z-50 flex h-14 items-center gap-1 px-2.5 chrome-glass-top sm:gap-2 sm:px-4"
       style={{ left: "var(--sidebar-w, 0px)" }}
     >
       <Link
         href="/"
         aria-label={onHome ? "Refresh Scroller home" : "Scroller home"}
-        className="group flex min-w-0 items-center gap-2.5"
+        className="group flex shrink-0 items-center gap-2.5"
         onClick={(event) => {
           if (!onHome) return;
           event.preventDefault();
@@ -263,10 +263,10 @@ export default function StickyHeader() {
           title="Back to AIOS"
         >
           <span
-            className="inline-flex h-7 items-center rounded-full border px-2.5 text-xs font-semibold leading-none group-hover/aios:text-[var(--accent)]"
+            className="inline-flex h-7 items-center rounded-full border px-2 text-xs font-semibold leading-none sm:px-2.5 group-hover/aios:text-[var(--accent)]"
             style={{ borderColor: "var(--border-strong)", color: "var(--foreground-muted)" }}
           >
-            ← AIOS
+            <span className="hidden sm:inline">←&nbsp;</span>AIOS
           </span>
         </a>
       ) : null}
@@ -292,14 +292,14 @@ export default function StickyHeader() {
         </span>
       )}
 
-      <div className="ml-auto flex items-center gap-1.5">
+      <div className="ml-auto flex items-center gap-1 sm:gap-1.5">
         <button
           type="button"
           onClick={() => setOpen((current) => (current === "sort" ? null : "sort"))}
           aria-expanded={open === "sort"}
           aria-label="Sort feed"
           title="Sort"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
+          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 max-[359px]:px-1.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
           style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}
         >
           <Shuffle className="h-4 w-4" />
@@ -311,7 +311,7 @@ export default function StickyHeader() {
           aria-expanded={open === "view"}
           aria-label="Change view"
           title="View"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
+          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 max-[359px]:px-1.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
           style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}
         >
           <LayoutGrid className="h-4 w-4" />
@@ -321,7 +321,7 @@ export default function StickyHeader() {
           type="button"
           onClick={() => setBrowseOpen(true)}
           aria-label="Open browse — all sources and topics"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
+          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 max-[359px]:px-1.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
           style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}
         >
           <Layers3 className="h-4 w-4" />
@@ -332,7 +332,7 @@ export default function StickyHeader() {
           onClick={() => setOpen((current) => (current === "assets" ? null : "assets"))}
           aria-expanded={open === "assets"}
           aria-label="Open asset navigation"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
+          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 max-[359px]:px-1.5 text-xs font-bold transition-colors hover:bg-[var(--surface-hover)]"
           style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}
         >
           <Cloud className="h-4 w-4" />
@@ -344,7 +344,7 @@ export default function StickyHeader() {
           onClick={() => setOpen((current) => (current === "gen" ? null : "gen"))}
           aria-expanded={open === "gen"}
           aria-label="Open generation destinations"
-          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-black transition-transform hover:-translate-y-0.5"
+          className="flex h-9 items-center gap-1.5 rounded-xl border px-2.5 max-[359px]:px-1.5 text-xs font-black transition-transform hover:-translate-y-0.5"
           style={{
             borderColor: "color-mix(in oklch, var(--publish-accent) 55%, transparent)",
             background: "color-mix(in oklch, var(--publish-accent) 16%, transparent)",
