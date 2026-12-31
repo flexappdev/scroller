@@ -6,6 +6,7 @@ import { RELEASES } from "@/lib/releases";
 export const metadata = {
   title: "Version history",
   description: "Scroller release notes — every version with a short summary of what shipped.",
+  alternates: { canonical: "/version" },
 };
 
 // Fully static — no data deps. Cached at the edge indefinitely once built.
