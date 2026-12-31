@@ -199,6 +199,11 @@ function NavItemLink({ item, onSelect }: { item: NavItem; onSelect: () => void }
   );
 }
 
+// Set only where Scroller runs behind the mm4 front door, which no longer adds the ABC bars here
+// (layout.tsx opts out). An installed app on the iPad has no browser back button, so this is the
+// way back. Unset on the public site, so nothing is shown there.
+const AIOS_URL = process.env.NEXT_PUBLIC_AIOS_URL?.trim() || "";
+
 export default function StickyHeader() {
   const pathname = usePathname();
   const router = useRouter();
@@ -248,6 +253,18 @@ export default function StickyHeader() {
           <span className="whitespace-nowrap text-[11px] leading-[14px]" style={{ color: "var(--foreground-muted)" }}>One feed, every source</span>
         </span>
       </Link>
+
+      {AIOS_URL ? (
+        <a
+          href={AIOS_URL}
+          data-testid="aios-back"
+          className="inline-flex h-7 shrink-0 items-center rounded-full border px-2.5 text-xs font-semibold leading-none hover:text-[var(--accent)]"
+          style={{ borderColor: "var(--border-strong)", color: "var(--foreground-muted)" }}
+          title="Back to AIOS"
+        >
+          ← AIOS
+        </a>
+      ) : null}
 
       <Link
         href="/version"
