@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ScrollerFeed from "@/components/scroller/ScrollerFeed";
+import PackViews from "@/components/scroller/PackViews";
 import { getScrollerPack, listScrollerPacks } from "@/lib/scroller";
 import { isScrollerLoggedIn } from "@/lib/auth-state";
 
@@ -38,7 +38,7 @@ export default async function ScrollerPage({ params }: PageProps) {
   const loggedIn = await isScrollerLoggedIn();
 
   return (
-    <ScrollerFeed
+    <PackViews
       manifest={pack.manifest}
       items={pack.items.slice(0, visibleCount)}
       totalCount={pack.items.length}

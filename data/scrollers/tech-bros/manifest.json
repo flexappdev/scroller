@@ -1,0 +1,14 @@
+{
+  "slug": "tech-bros",
+  "name": "Tech Bros",
+  "tagline": "Who tech is talking about, ranked live.",
+  "description": "The 58 best-known figures in tech, ranked by a live popularity score from Wikipedia views and Hacker News mentions. Refreshed daily; updated 2026-11-29.",
+  "theme": "dark",
+  "updatedAt": "2026-11-29T08:52:45.507Z",
+  "monetization": {
+    "type": "lead",
+    "gateAfter": 25,
+    "ctaLabel": "Build your own ranked app with ABC",
+    "ctaUrl": "https://www.flexappdev.com/"
+  }
+}

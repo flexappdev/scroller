@@ -1,0 +1,59 @@
+rank,name,role,organisation,group,score,wikipedia_typical_30d,wikipedia_views_30d,wikipedia_trend_wow_pct,news_articles_7d,retrieved_at
+1,Jensen Huang,CEO,Nvidia,AI,100,1917690,5451205,2,242,2026-11-29T08:52:45.507Z
+2,Elon Musk,CEO,"Tesla, SpaceX, xAI",Builders,87,710970,714673,-21,71,2026-11-29T08:52:45.507Z
+3,Sam Altman,CEO,OpenAI,AI,83,553770,536408,-40,47,2026-11-29T08:52:45.507Z
+4,Dario Amodei,CEO,Anthropic,AI,76,475950,760516,-66,19,2026-11-29T08:52:45.507Z
+5,Jeff Bezos,Founder,"Amazon, Blue Origin",Builders,71.9,1464510,1499615,-61,5,2026-11-29T08:52:45.507Z
+6,Bill Gates,Co-founder,Microsoft,Legends,70.8,135660,162388,-23,19,2026-11-29T08:52:45.507Z
+7,Tim Cook,CEO,Apple,Operators,64.8,77970,147257,-37,11,2026-11-29T08:52:45.507Z
+8,Larry Ellison,Co-founder,Oracle,Legends,64.4,143640,201113,-25,7,2026-11-29T08:52:45.507Z
+9,Mark Zuckerberg,CEO,Meta,Builders,64,164670,180248,1,6,2026-11-29T08:52:45.507Z
+10,Peter Thiel,Investor,"Founders Fund, Palantir",Investors,62.7,323910,349665,-43,3,2026-11-29T08:52:45.507Z
+11,Yann LeCun,Researcher,NYU,Scientists,60.5,27660,30644,38,11,2026-11-29T08:52:45.507Z
+12,Sam Bankman-Fried,Founder,FTX,Crypto,60.3,182280,645108,171,3,2026-11-29T08:52:45.507Z
+13,Geoffrey Hinton,Researcher,University of Toronto,Scientists,59.3,95460,99481,-5,4,2026-11-29T08:52:45.507Z
+14,Sergey Brin,Co-founder,Google,Legends,59,90360,109616,-17,4,2026-11-29T08:52:45.507Z
+15,Demis Hassabis,CEO,Google DeepMind,AI,58.9,62850,65149,-23,5,2026-11-29T08:52:45.507Z
+16,Palmer Luckey,Founder,Anduril,Builders,58.5,115770,244291,22,3,2026-11-29T08:52:45.507Z
+17,Alexandr Wang,Chief AI Officer,Meta,AI,57.4,89070,108047,151,3,2026-11-29T08:52:45.507Z
+18,Lisa Su,CEO,AMD,Operators,56.9,270930,664510,-30,1,2026-11-29T08:52:45.507Z
+19,Ilya Sutskever,Co-founder,Safe Superintelligence,AI,56.7,76500,95266,-34,3,2026-11-29T08:52:45.507Z
+20,Alex Karp,CEO,Palantir,Builders,56.3,114210,137998,-30,2,2026-11-29T08:52:45.507Z
+21,Satya Nadella,CEO,Microsoft,Operators,55.5,56430,79112,-30,3,2026-11-29T08:52:45.507Z
+22,Marc Andreessen,Investor,Andreessen Horowitz,Investors,55.5,38100,39365,-14,4,2026-11-29T08:52:45.507Z
+23,Patrick Collison,CEO,Stripe,Builders,55,18660,20134,14,6,2026-11-29T08:52:45.507Z
+24,Mark Cuban,Investor,Cost Plus Drugs,Investors,54.9,81270,88483,-8,2,2026-11-29T08:52:45.507Z
+25,Changpeng Zhao,Founder,Binance,Crypto,54.9,82320,130316,250,2,2026-11-29T08:52:45.507Z
+26,Jack Ma,Co-founder,Alibaba,Builders,54.4,43470,47263,13,3,2026-11-29T08:52:45.507Z
+27,Jack Dorsey,Co-founder,"Block, Twitter",Builders,54.1,40110,46375,-43,3,2026-11-29T08:52:45.507Z
+28,Andrej Karpathy,Founder,Eureka Labs,Scientists,53.7,37110,38623,-1,3,2026-11-29T08:52:45.507Z
+29,Larry Page,Co-founder,Google,Legends,52.3,89430,109606,-11,1,2026-11-29T08:52:45.507Z
+30,Sundar Pichai,CEO,Alphabet,Operators,51.7,76140,81448,-7,1,2026-11-29T08:52:45.507Z
+31,Michael Dell,Founder,Dell,Legends,50.4,56640,58074,-5,1,2026-11-29T08:52:45.507Z
+32,Brian Armstrong,CEO,Coinbase,Crypto,50.4,8160,31509,-39,5,2026-11-29T08:52:45.507Z
+33,Eric Schmidt,Former CEO,Google,Legends,50.3,55230,69659,-53,1,2026-11-29T08:52:45.507Z
+34,Steve Ballmer,Former CEO,Microsoft,Legends,49.8,48750,52378,-10,1,2026-11-29T08:52:45.507Z
+35,Mustafa Suleyman,CEO,Microsoft AI,AI,46.8,23580,24286,13,1,2026-11-29T08:52:45.507Z
+36,Andy Jassy,CEO,Amazon,Operators,46.6,22470,31527,-63,1,2026-11-29T08:52:45.507Z
+37,Garry Tan,CEO,Y Combinator,Investors,45.8,9030,10649,-54,2,2026-11-29T08:52:45.507Z
+38,Evan Spiegel,CEO,Snap,Builders,45.1,53220,60223,-3,0,2026-11-29T08:52:45.507Z
+39,Paul Graham,Co-founder,Y Combinator,Investors,44.6,13950,14092,-11,1,2026-11-29T08:52:45.507Z
+40,Mira Murati,Founder,Thinking Machines Lab,AI,44.1,41010,54611,-37,0,2026-11-29T08:52:45.507Z
+41,Greg Brockman,President,OpenAI,AI,43.5,36300,49136,-50,0,2026-11-29T08:52:45.507Z
+42,Masayoshi Son,CEO,SoftBank,Investors,42.5,28500,29182,-16,0,2026-11-29T08:52:45.507Z
+43,Reid Hoffman,Investor,"Greylock, LinkedIn",Investors,42.3,27090,35632,-26,0,2026-11-29T08:52:45.507Z
+44,Fei-Fei Li,Founder,World Labs,Scientists,42,24780,26789,-22,0,2026-11-29T08:52:45.507Z
+45,Travis Kalanick,Co-founder,Uber,Builders,42,24720,36905,-53,0,2026-11-29T08:52:45.507Z
+46,Chamath Palihapitiya,Investor,Social Capital,Investors,41.9,24420,27517,-12,0,2026-11-29T08:52:45.507Z
+47,Vinod Khosla,Investor,Khosla Ventures,Investors,41.8,23640,27369,-46,0,2026-11-29T08:52:45.507Z
+48,David Sacks,Investor,Craft Ventures,Investors,41.3,21000,27935,-17,0,2026-11-29T08:52:45.507Z
+49,Brian Chesky,CEO,Airbnb,Builders,40.1,15810,17465,-11,0,2026-11-29T08:52:45.507Z
+50,Daniel Ek,Founder,Spotify,Builders,39.9,15120,15387,2,0,2026-11-29T08:52:45.507Z
+51,Shou Zi Chew,CEO,TikTok,Operators,39.6,14040,18726,-53,0,2026-11-29T08:52:45.507Z
+52,Vitalik Buterin,Co-founder,Ethereum,Crypto,39.5,13560,21854,-15,0,2026-11-29T08:52:45.507Z
+53,Liang Wenfeng,Founder,DeepSeek,AI,39.3,13140,16187,112,0,2026-11-29T08:52:45.507Z
+54,Arthur Mensch,CEO,Mistral AI,AI,37.7,8880,13666,-37,0,2026-11-29T08:52:45.507Z
+55,Lei Jun,CEO,Xiaomi,Builders,36.5,6690,6782,22,0,2026-11-29T08:52:45.507Z
+56,Aravind Srinivas,CEO,Perplexity,AI,36.4,6480,7103,-32,0,2026-11-29T08:52:45.507Z
+57,Ren Zhengfei,Founder,Huawei,Builders,36.2,6150,6473,24,0,2026-11-29T08:52:45.507Z
+58,Pony Ma,CEO,Tencent,Builders,33.5,3240,3489,-19,0,2026-11-29T08:52:45.507Z

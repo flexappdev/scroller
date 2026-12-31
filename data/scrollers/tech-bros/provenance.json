@@ -1,0 +1,24 @@
+{
+  "retrieved_at": "2026-11-29T08:52:45.507Z",
+  "method": "Mixed popularity score. Wikipedia uses the median day × 30 to resist bot or viral spikes. Each source log-scaled to 0–100 against the top value, then weighted; a missing source is dropped and the weights rescaled.",
+  "weights": {
+    "wikipedia": 0.6,
+    "news": 0.4,
+    "youtube": null
+  },
+  "sources": [
+    {
+      "name": "Wikimedia Analytics API, per-article daily user pageviews, last 30 complete days",
+      "docs": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html"
+    },
+    {
+      "name": "Algolia Hacker News Search API, stories and comments, last 7 days",
+      "docs": "https://hn.algolia.com/api"
+    },
+    {
+      "name": "YouTube Data API",
+      "status": "pending: key not available on mm4"
+    }
+  ],
+  "candidates": 58
+}
