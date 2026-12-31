@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import type { AppEntry } from "@/lib/fetchers";
 import PageBrowser from "@/components/PageBrowser";
@@ -63,13 +64,11 @@ export default function AppsClient({ apps }: { apps: AppEntry[] }) {
               >
                 {!a.placeholder && (
                   <div className="aspect-[16/9] bg-zinc-900 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                    <SmartImg
                       src={screenshotFor(a.id)}
                       alt={a.display_name}
                       className="w-full h-full object-cover"
-                      loading="lazy"
-                      onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+                      hideOnError
                     />
                   </div>
                 )}

@@ -1,3 +1,4 @@
+import SmartImg from "@/components/SmartImg";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
@@ -50,8 +51,7 @@ export default async function ItemDetailPage({ params }: { params: Promise<{ id:
   return (
     <article className="relative min-h-[100svh] w-full overflow-hidden bg-black text-white">
       {detail.image && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={detail.image} alt={detail.title} className="absolute inset-0 h-full w-full object-cover" />
+        <SmartImg size="full" priority src={detail.image} alt={detail.title} className="absolute inset-0 h-full w-full object-cover" />
       )}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.55)_0%,rgba(0,0,0,.15)_40%,rgba(0,0,0,.9)_100%)]" />
 

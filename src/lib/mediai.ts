@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { isCheckedTopic } from "@/lib/checked-topics";
 import { tryGetDb } from "@/lib/mongo-admin";
 
@@ -145,57 +146,58 @@ function groupAssets(assets: NormalizedAsset[]): MediaiArticle[] {
   return [...grouped.values()].sort((a, b) => b.updatedAt - a.updatedAt);
 }
 
-async function getMediaiSnapshotPage(offset: number, limit: number, provider?: string | null): Promise<MediaiPage> {
+const SNAPSHOT_TTL_MS = 5 * 60 * 1000;
+let snapshotCache: { at: number; assets: NormalizedAsset[] } | null = null;
+let snapshotLoading: Promise<NormalizedAsset[]> | null = null;
+
+/**
+ * The public snapshot is about 20 MB. Downloading and parsing it once per page of the feed ran a
+ * 1 GB server out of memory when the whole feed was paged. Keep one copy for five minutes, already
+ * cut down to the topics the feed may show, and share one download between requests that arrive
+ * together. A failed refresh serves the last good copy; with none, it throws, so a failure is never
+ * mistaken for the end of the feed.
+ */
+async function loadSnapshotAssets(): Promise<NormalizedAsset[]> {
+  if (snapshotCache && Date.now() - snapshotCache.at < SNAPSHOT_TTL_MS) return snapshotCache.assets;
+  if (snapshotLoading) return snapshotLoading;
   const snapshotUrl = process.env.MEDIAI_SNAPSHOT_URL || "https://mediai-public.vercel.app/data.json";
+  snapshotLoading = (async () => {
+    try {
+      const response = await fetch(snapshotUrl, { cache: "no-store" });
+      if (!response.ok) throw new Error(`snapshot answered ${response.status}`);
+      const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
+      const all = Array.isArray(snapshot.items) ? snapshot.items : [];
+      const assets = all
+        .map((doc) => normalizeAsset(doc))
+        .filter((asset): asset is NormalizedAsset => Boolean(asset))
+        // Hidden topics (real people) are dropped before paging, so no page comes back empty.
+        .filter((asset) => isCheckedTopic(asset.topic));
+      snapshotCache = { at: Date.now(), assets };
+      return assets;
+    } catch (error) {
+      console.warn("[mediai] public snapshot fallback failed", error);
+      if (snapshotCache) return snapshotCache.assets;
+      throw error;
+    }
+  })();
   try {
-    const response = await fetch(snapshotUrl, { next: { revalidate: 300 } });
-    if (!response.ok) return { items: [], nextOffset: null };
-    const snapshot = (await response.json()) as { items?: Array<Record<string, unknown>> };
-    const all = Array.isArray(snapshot.items) ? snapshot.items : [];
-    const allAssets = all
-      .map((doc) => normalizeAsset(doc))
-      .filter((asset): asset is NormalizedAsset => Boolean(asset))
-      .filter((asset) => !provider || asset.provider === normalizeProvider(provider));
-    const assets = allAssets.slice(offset, offset + limit);
-    return {
-      items: groupAssets(assets),
-      nextOffset: offset + assets.length < allAssets.length ? offset + assets.length : null,
-    };
-  } catch (error) {
-    console.warn("[mediai] public snapshot fallback failed", error);
-    return { items: [], nextOffset: null };
+    return await snapshotLoading;
+  } finally {
+    snapshotLoading = null;
   }
 }
 
-/**
- * Read Mediai's continuously-updated AIDB.media_baseline collection and
- * collapse the generated image + motion variants + narration into one
- * swipeable Wikipedia-topic card.
- *
- * Pagination is deliberately based on raw media rows rather than grouped
- * articles. A page boundary can therefore repeat an article; the client
- * merges repeated article IDs so no asset is lost.
- */
-export async function getMediaiPage({
-  offset = 0,
-  rawLimit = DEFAULT_RAW_PAGE,
-  provider = null,
-}: {
-  offset?: number;
-  rawLimit?: number;
-  provider?: string | null;
-} = {}): Promise<MediaiPage> {
-  const normalizedProvider = normalizeProvider(provider);
-  const db = await tryGetDb(DB_NAME);
-  if (!db) return getMediaiSnapshotPage(
-    Math.max(0, Math.floor(offset)),
-    Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit))),
-    normalizedProvider,
-  );
+async function getMediaiSnapshotPage(offset: number, limit: number, provider?: string | null): Promise<MediaiPage> {
+  const wanted = provider ? normalizeProvider(provider) : null;
+  const allAssets = (await loadSnapshotAssets()).filter((asset) => !wanted || asset.provider === wanted);
+  const assets = allAssets.slice(offset, offset + limit);
+  return {
+    items: groupAssets(assets),
+    nextOffset: offset + assets.length < allAssets.length ? offset + assets.length : null,
+  };
+}
 
-  const safeOffset = Math.max(0, Math.floor(offset));
-  const safeLimit = Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit)));
-
+function assetQuery(normalizedProvider: string | null) {
   const usableAsset = {
     $or: [
       { url: { $type: "string", $ne: "" } },
@@ -224,7 +226,38 @@ export async function getMediaiPage({
       }
     : null;
 
-  const query = providerFilter ? { $and: [usableAsset, providerFilter] } : usableAsset;
+  return providerFilter ? { $and: [usableAsset, providerFilter] } : usableAsset;
+}
+
+/**
+ * Read Mediai's continuously-updated AIDB.media_baseline collection and
+ * collapse the generated image + motion variants + narration into one
+ * swipeable Wikipedia-topic card.
+ *
+ * Pagination is deliberately based on raw media rows rather than grouped
+ * articles. A page boundary can therefore repeat an article; the client
+ * merges repeated article IDs so no asset is lost.
+ */
+async function readMediaiPage({
+  offset = 0,
+  rawLimit = DEFAULT_RAW_PAGE,
+  provider = null,
+}: {
+  offset?: number;
+  rawLimit?: number;
+  provider?: string | null;
+} = {}): Promise<MediaiPage> {
+  const normalizedProvider = normalizeProvider(provider);
+  const db = await tryGetDb(DB_NAME);
+  if (!db) return getMediaiSnapshotPage(
+    Math.max(0, Math.floor(offset)),
+    Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit))),
+    normalizedProvider,
+  );
+
+  const query = assetQuery(normalizedProvider);
+  const safeOffset = Math.max(0, Math.floor(offset));
+  const safeLimit = Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit)));
 
   const docs = await db
     .collection(COLLECTION)
@@ -242,4 +275,64 @@ export async function getMediaiPage({
     items: groupAssets(assets),
     nextOffset: docs.length === safeLimit ? safeOffset + docs.length : null,
   };
+}
+
+export type MediaiTotals = { total: number; image: number; video: number; audio: number };
+
+/** How many assets the whole selection holds, not just the ones loaded so far. */
+async function readMediaiTotals(provider: string | null): Promise<MediaiTotals> {
+  const normalizedProvider = normalizeProvider(provider);
+  const totals: MediaiTotals = { total: 0, image: 0, video: 0, audio: 0 };
+  const add = (value: unknown, amount: number) => {
+    const kind = normalizeKind(value);
+    if (!kind) return;
+    totals[kind] += amount;
+    totals.total += amount;
+  };
+
+  const db = await tryGetDb(DB_NAME);
+  if (db) {
+    const rows = await db.collection(COLLECTION).aggregate<{ _id: unknown; n: number }>([
+      { $match: assetQuery(normalizedProvider) },
+      { $group: { _id: { $ifNull: ["$kind", { $ifNull: ["$type", "$media_type"] }] }, n: { $sum: 1 } } },
+    ], { maxTimeMS: 8000 }).toArray();
+    rows.forEach((row) => add(row._id, row.n));
+    return totals;
+  }
+
+  // The kept copy already holds only what the feed can show: hidden topics (real people) are not counted.
+  for (const asset of await loadSnapshotAssets()) {
+    if (!normalizedProvider || asset.provider === normalizedProvider) add(asset.kind, 1);
+  }
+  return totals;
+}
+
+// The public snapshot is about 20 MB, too big for the fetch cache, so it used to be
+// downloaded again on every visit. The finished page is small: keep that instead.
+// An empty answer means something failed, so it is thrown, never kept.
+const keptPage = unstable_cache(async (offset: number, rawLimit: number, provider: string | null) => {
+  const page = await readMediaiPage({ offset, rawLimit, provider });
+  // An empty first page means something failed. A later page can be empty for a good reason: with
+  // the database, every asset on it may belong to a hidden topic, and the feed must carry on.
+  if (!page.items.length && offset === 0) throw new Error("no Mediai items");
+  return page;
+}, ["mediai-page-2"], { revalidate: 300 });
+
+const keptTotals = unstable_cache(async (provider: string | null) => {
+  const totals = await readMediaiTotals(provider);
+  if (!totals.total) throw new Error("no Mediai totals");
+  return totals;
+}, ["mediai-totals-2"], { revalidate: 600 });
+
+export async function getMediaiPage({ offset = 0, rawLimit = DEFAULT_RAW_PAGE, provider = null }: { offset?: number; rawLimit?: number; provider?: string | null } = {}): Promise<MediaiPage> {
+  try {
+    return await keptPage(Math.max(0, Math.floor(offset)), Math.max(20, Math.min(MAX_RAW_PAGE, Math.floor(rawLimit))), normalizeProvider(provider));
+  } catch (error) {
+    console.warn("[mediai] no items", error);
+    return { items: [], nextOffset: null };
+  }
+}
+
+export async function getMediaiTotals(provider: string | null = null): Promise<MediaiTotals> {
+  return keptTotals(normalizeProvider(provider));
 }

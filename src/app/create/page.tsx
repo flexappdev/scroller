@@ -36,7 +36,7 @@ export default function CreatePage() {
       </section>
 
       <div className="mt-6 flex flex-wrap gap-3">
-        <Link href="/scroller/ai-context-2026" className="rounded-xl px-4 py-3 text-sm font-black text-black" style={{ background: "var(--accent)" }}>
+        <Link href="/scroller/ai-context-2026" className="rounded-xl px-4 py-3 text-sm font-black text-white" style={{ background: "var(--brand)", color: "#fff" }}>
           Open AI Context 2026
         </Link>
         <Link href="/browse" className="rounded-xl border px-4 py-3 text-sm font-bold" style={{ borderColor: "var(--border)" }}>

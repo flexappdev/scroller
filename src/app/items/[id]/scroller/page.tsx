@@ -1,3 +1,4 @@
+import SmartImg from "@/components/SmartImg";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
@@ -22,8 +23,7 @@ export default async function ItemScrollerPage({ params }: { params: Promise<{ i
     <main className="fixed inset-0 z-20 h-[100dvh] w-full snap-y snap-mandatory overflow-y-auto overscroll-y-contain bg-black text-white [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       <section className="relative h-[100dvh] w-full snap-start snap-always overflow-hidden bg-zinc-950">
         {detail.image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={detail.image} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" />
+          <SmartImg size="full" priority src={detail.image} alt="" className="absolute inset-0 h-full w-full object-cover" />
         )}
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.55)_0%,rgba(0,0,0,.05)_36%,rgba(0,0,0,.3)_58%,rgba(0,0,0,.95)_100%)]" />
 

@@ -3,11 +3,14 @@
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Bookmark, ExternalLink, Info, Share2, Volume2, VolumeX } from "lucide-react";
-import type { MediaiArticle, MediaiPage } from "@/lib/mediai";
+import type { MediaiArticle, MediaiPage, MediaiTotals } from "@/lib/mediai";
 import MediaDetailSheet from "./MediaDetailSheet";
 import AdSenseFeedCard from "./AdSenseFeedCard";
 import { Heart } from "lucide-react";
-import CardActions from "./CardActions";
+import SmartImg from "./SmartImg";
+import { Lines, Loader } from "./Loader";
+import { count, useShareAssetTotal } from "@/lib/asset-total";
+import { useWikiSummary } from "@/lib/wiki-summary";
 import { pushHistory, useLikesSaves } from "@/lib/likes-saves";
 
 function mergeArticles(current: MediaiArticle[], incoming: MediaiArticle[]): MediaiArticle[] {
@@ -64,6 +67,24 @@ export default function MediaiFeed({
   const [refreshing, setRefreshing] = useState(false);
   const [savedIds, setSavedIds] = useState<Set<string>>(new Set());
   const feedRef = useRef<HTMLDivElement>(null);
+  const [totals, setTotals] = useState<MediaiTotals | null>(null);
+
+  // Counted after the feed is on screen, so it never slows the first card.
+  useEffect(() => {
+    let live = true;
+    fetch(`/api/mediai/totals${provider ? `?provider=${encodeURIComponent(provider)}` : ""}`)
+      .then((response) => (response.ok ? response.json() : null))
+      .then((value: MediaiTotals | null) => { if (live && value?.total) setTotals(value); })
+      .catch(() => undefined);
+    return () => { live = false; };
+  }, [provider]);
+
+  const kinds = totals ? `${count(totals.image)} images, ${count(totals.video)} videos, ${count(totals.audio)} audio` : undefined;
+  useShareAssetTotal(
+    detail
+      ? { total: detail.assetCount, label: `asset${detail.assetCount === 1 ? "" : "s"} for ${detail.topic}` }
+      : totals ? { total: totals.total, label: "assets", detail: kinds } : null,
+  );
 
   useEffect(() => {
     try {
@@ -211,7 +232,7 @@ export default function MediaiFeed({
     setItems((current) => shuffled(current));
     setActiveIndex(0);
     feedRef.current?.scrollTo({ top: 0, behavior: "instant" });
-    window.setTimeout(() => setRefreshing(false), 220);
+    window.setTimeout(() => setRefreshing(false), 420);
   }, []);
 
   const applySort = useCallback((mode: "random" | "ranked" | "alpha") => {
@@ -223,7 +244,7 @@ export default function MediaiFeed({
     });
     setActiveIndex(0);
     feedRef.current?.scrollTo({ top: 0, behavior: "instant" });
-    window.setTimeout(() => setRefreshing(false), 220);
+    window.setTimeout(() => setRefreshing(false), 420);
   }, []);
 
   const [viewMode, setViewMode] = useState<"scroll" | "grid" | "table">("scroll");
@@ -292,6 +313,7 @@ export default function MediaiFeed({
     return (
       <main className="fixed inset-0 z-20 overflow-hidden bg-black text-white" data-testid="mediai-feed">
         <div className="h-[100dvh] w-full overflow-y-auto pb-[5rem] pt-14">
+          <FeedBar loaded={items.length} total={totals?.total ?? null} kinds={kinds} more={nextOffset !== null} loading={loadingMore} onMore={loadMore} />
           <div className="grid grid-cols-[repeat(auto-fill,minmax(90px,1fr))] gap-1 p-1">
             {items.map((item) => (
               <button
@@ -303,8 +325,7 @@ export default function MediaiFeed({
                 title={item.topic}
               >
                 {item.imageUrl && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={item.imageUrl} alt="" className="h-full w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+                  <SmartImg src={item.imageUrl} alt="" className="h-full w-full object-cover" />
                 )}
                 <span className="absolute inset-x-0 bottom-0 truncate bg-gradient-to-t from-black/80 to-transparent px-1.5 py-1 text-[9px] font-bold text-white opacity-0 group-hover:opacity-100">{item.topic}</span>
               </button>
@@ -320,6 +341,7 @@ export default function MediaiFeed({
     return (
       <main className="fixed inset-0 z-20 overflow-hidden bg-black text-white" data-testid="mediai-feed">
         <div className="h-[100dvh] w-full overflow-y-auto pb-[5rem] pt-14">
+          <FeedBar loaded={items.length} total={totals?.total ?? null} kinds={kinds} more={nextOffset !== null} loading={loadingMore} onMore={loadMore} />
           <ul className="divide-y divide-zinc-900">
             {items.map((item) => (
               <li key={item.id}>
@@ -329,8 +351,7 @@ export default function MediaiFeed({
                   className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-zinc-950/60"
                 >
                   {item.imageUrl && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={item.imageUrl} alt="" className="h-10 w-10 shrink-0 rounded object-cover" loading="lazy" />
+                    <SmartImg src={item.imageUrl} alt="" className="h-10 w-10 shrink-0 rounded object-cover" />
                   )}
                   <span className="min-w-0 flex-1 truncate text-sm font-medium">{item.topic}</span>
                   <span className="shrink-0 rounded-full border border-zinc-800 px-2 py-0.5 text-[10px] font-mono text-zinc-500">{item.provider === "chatgpt" ? "chatgpt" : "mediai"}</span>
@@ -357,6 +378,9 @@ export default function MediaiFeed({
         {items.map((item, index) => (
           <Fragment key={item.id}>
             <MediaCard
+              near={Math.abs(index - activeIndex) <= 2}
+              next={Math.abs(index - activeIndex) <= 1}
+              assets={totals?.total ?? null}
               item={item}
               index={index}
               total={items.length}
@@ -374,30 +398,65 @@ export default function MediaiFeed({
             ) : null}
           </Fragment>
         ))}
-        {loadingMore && <div className="h-1 w-full bg-pink-500/60" aria-label="Loading more Mediai items" />}
       </div>
+      {(refreshing || (loadingMore && activeIndex >= items.length - 2)) && (
+        <div className="pointer-events-none absolute inset-x-0 top-[4.25rem] z-30 flex justify-center">
+          <Loader label={refreshing ? "Rolling the dice" : "Loading more cards"} className="loader-pill rounded-full px-4 py-2" />
+        </div>
+      )}
       <MediaDetailSheet item={detail} onClose={closeDetail} />
     </main>
   );
 }
 
-function MediaCard({
+function FeedBar({ loaded, total, kinds, more, loading, onMore }: { loaded: number; total: number | null; kinds?: string; more: boolean; loading: boolean; onMore: () => void }) {
+  return (
+    <div className="flex min-h-11 flex-wrap items-center gap-x-3 gap-y-1 px-3 py-2 text-xs text-zinc-400">
+      <span><b className="text-sm tabular-nums text-zinc-100">{total === null ? "…" : count(total)}</b> assets</span>
+      {kinds && <span className="hidden sm:inline">{kinds}</span>}
+      <span className="ml-auto tabular-nums">{count(loaded)} topics loaded</span>
+      {loading ? <Loader label="Loading more" className="text-xs" /> : more ? <button type="button" onClick={onMore} className="rounded-full border px-3 py-1 font-semibold text-zinc-100" style={{ borderColor: "var(--border-strong)" }}>Load more</button> : null}
+    </div>
+  );
+}
+
+type CardProps = {
+  item: MediaiArticle;
+  index: number;
+  total: number;
+  assets: number | null;
+  active: boolean;
+  near: boolean;
+  next: boolean;
+  onOpenDetail: () => void;
+  saved: boolean;
+  onToggleSave: () => void;
+};
+
+/** Only the card you're on and its neighbours are drawn; the rest just hold their place. */
+function MediaCard(props: CardProps) {
+  return (
+    <section data-card-index={props.index} className="relative h-[100dvh] w-full snap-start snap-always overflow-hidden bg-zinc-950" aria-label={props.item.topic}>
+      {props.near && <CardBody {...props} />}
+    </section>
+  );
+}
+
+function CardBody({
   item,
   index,
   total,
+  assets,
+  next,
   active,
   onOpenDetail,
   saved,
   onToggleSave,
-}: {
-  item: MediaiArticle;
-  index: number;
-  total: number;
-  active: boolean;
-  onOpenDetail: () => void;
-  saved: boolean;
-  onToggleSave: () => void;
-}) {
+}: CardProps) {
+  const [pictureReady, setPictureReady] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
+  const [videoFailed, setVideoFailed] = useState(false);
+  const { summary, loading: loadingWords } = useWikiSummary(next && item.provider !== "chatgpt" ? item.topic : null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [audioPlaying, setAudioPlaying] = useState(false);
@@ -446,34 +505,39 @@ function MediaCard({
 
   const mediaLabel = [
     item.imageUrl ? "image" : null,
-    item.videoUrls.length ? `${item.videoUrls.length} motion` : null,
+    item.videoUrls.length ? `${item.videoUrls.length} video${item.videoUrls.length === 1 ? "" : "s"}` : null,
     item.audioUrl ? "audio" : null,
   ].filter(Boolean).join(" · ");
 
   return (
-    <section data-card-index={index} className="relative h-[100dvh] w-full snap-start snap-always overflow-hidden bg-zinc-950" aria-label={item.topic}>
+    <>
       <button
         type="button"
         onClick={onOpenDetail}
         aria-label={`Open details for ${item.topic}`}
         className="absolute inset-0 z-[5] cursor-pointer bg-transparent"
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,#3f0a2a_0%,#111_48%,#000_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,#0b3a52_0%,#141414_52%,#0a0a0a_100%)]" />
       {item.imageUrl && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={item.imageUrl} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" loading={active ? "eager" : "lazy"} />
+        <SmartImg src={item.imageUrl} alt="" size={next ? "full" : "thumb"} priority={active} onReady={() => setPictureReady(true)} className="absolute inset-0 h-full w-full object-cover" />
       )}
       {videoUrl && (
         <video
           ref={videoRef}
           src={videoUrl}
-          poster={item.imageUrl || undefined}
           muted
           loop
           playsInline
-          preload={active ? "auto" : "metadata"}
-          className="absolute inset-0 h-full w-full object-cover"
+          preload={active ? "auto" : "none"}
+          onPlaying={() => setVideoReady(true)}
+          onError={() => setVideoFailed(true)}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${videoReady ? "opacity-100" : "opacity-0"}`}
         />
+      )}
+      {active && (item.imageUrl ? !pictureReady : videoUrl && !videoReady && !videoFailed) && (
+        <div className="loader-late pointer-events-none absolute inset-0 z-[6] flex items-center justify-center">
+          <Loader label={item.imageUrl ? "Loading picture" : "Loading video"} className="loader-pill rounded-full px-4 py-2" />
+        </div>
       )}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.52)_0%,rgba(0,0,0,.04)_34%,rgba(0,0,0,.25)_58%,rgba(0,0,0,.94)_100%)]" />
 
@@ -532,15 +596,22 @@ function MediaCard({
           paddingBottom: 12,
         }}
       >
-        <div className="mb-2 flex items-center gap-2">
-          <span className="rounded-full border border-[color-mix(in_oklch,var(--accent)_52%,transparent)] bg-[color-mix(in_oklch,var(--accent)_16%,transparent)] px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.13em] text-[var(--accent)] backdrop-blur">{item.provider === "chatgpt" ? "ChatGPT · Archive" : "Wikipedia · Mediai"}</span>
-          <span className="text-[10px] font-bold tabular-nums text-white/55">{index + 1} / {total}</span>
+        <div className="on-picture mb-2 flex flex-wrap items-center gap-2 text-xs font-semibold">
+          <span className="rounded-full px-2.5 py-1" style={{ background: "var(--brand)", color: "#fff" }}>{item.provider === "chatgpt" ? "ChatGPT archive" : "Wikipedia"}</span>
+          <span className="tabular-nums" style={{ color: "rgba(255,255,255,.75)" }}>{index + 1} of {count(total)}{assets ? ` · ${count(assets)} assets` : ""}</span>
         </div>
-        <h1 className="scroller-display line-clamp-2 max-w-5xl text-[clamp(1.5rem,6.5vw,3.25rem)] font-black uppercase leading-[0.95] tracking-[-0.055em] text-white [text-shadow:0_2px_24px_rgba(0,0,0,.75)]">{item.topic}</h1>
-        <p className="mt-2 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--accent)]/85">{mediaLabel || `${item.assetCount} generated assets`}</p>
-        <p className="mt-1 text-sm font-medium text-white/70 line-clamp-1">Tap card for details · ↑↓ or swipe to scroll.</p>
+        <h1 className="on-picture line-clamp-2 max-w-4xl text-balance text-[clamp(1.6rem,6vw,3rem)] font-bold leading-[1.08] tracking-[-0.015em] [text-shadow:0_2px_24px_rgba(0,0,0,.75)]">{item.topic}</h1>
+        <div className="mt-2 max-w-2xl" data-testid="card-words">
+          {loadingWords ? <Lines /> : (
+            <>
+              {summary?.tagline && <p className="line-clamp-1 text-base font-semibold first-letter:uppercase" style={{ color: "#9ed2ec" }}>{summary.tagline}</p>}
+              {(summary?.extract || item.prompt) && <p className="mt-1 line-clamp-2 text-sm leading-5" style={{ color: "rgba(255,255,255,.86)" }}>{summary?.extract || item.prompt}</p>}
+            </>
+          )}
+        </div>
+        <p className="mt-2 text-xs" style={{ color: "rgba(255,255,255,.65)" }}>{mediaLabel || `${item.assetCount} assets`} · Tap for details</p>
       </div>
-    </section>
+    </>
   );
 }
 

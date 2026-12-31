@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import { useState } from "react";
 import type { Video } from "@/lib/fetchers";
 import PageBrowser from "@/components/PageBrowser";
@@ -41,8 +42,7 @@ export default function VideosClient({ videos }: { videos: Video[] }) {
                 onClick={() => openVideo(v)}
                 className="text-left group rounded-lg border border-zinc-800 bg-zinc-900/60 overflow-hidden transition-colors hover:border-zinc-700"
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={v.thumbnail} alt={v.title} className="aspect-video w-full object-cover" />
+                <SmartImg src={v.thumbnail} alt={v.title} className="aspect-video w-full object-cover" />
                 <div className="p-3">
                   <h3 className="line-clamp-2 text-sm font-medium text-zinc-100 group-hover:text-white">{v.title}</h3>
                   <p className="mt-1 text-[11px] text-zinc-500">{new Date(v.published).toLocaleDateString()}</p>
@@ -60,8 +60,7 @@ export default function VideosClient({ videos }: { videos: Video[] }) {
                   onClick={() => openVideo(v)}
                   className="w-full text-left flex items-center gap-3 rounded-md border border-zinc-800/60 hover:border-emerald-700/50 bg-zinc-950/40 p-3 transition-colors group"
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={v.thumbnail} alt={v.title} className="h-12 w-20 rounded object-cover shrink-0" />
+                  <SmartImg src={v.thumbnail} alt={v.title} className="h-12 w-20 rounded object-cover shrink-0" />
                   <div className="flex-1 min-w-0">
                     <h3 className="text-sm font-medium text-zinc-100 group-hover:text-emerald-400 truncate">{v.title}</h3>
                     <p className="text-[11px] text-zinc-500">{new Date(v.published).toLocaleDateString()}</p>

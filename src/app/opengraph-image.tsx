@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { ICON_SVG, svgUrl } from "@/lib/icon-svg";
 
 export const alt = "Scroller — mobile-first vertical feed across videos, repos, prompts, apps, sites, wiki and images";
 export const size = { width: 1200, height: 630 };
@@ -11,7 +12,7 @@ export default function OpengraphImage() {
         style={{
           width: "100%",
           height: "100%",
-          background: "#0a0a0a",
+          background: "#181818",
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
@@ -21,23 +22,8 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div
-            style={{
-              width: 64,
-              height: 64,
-              borderRadius: 12,
-              background: "#0a0a0a",
-              border: "3px solid #10b981",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 40,
-              color: "#10b981",
-              fontWeight: 700,
-            }}
-          >
-            S
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="" width={64} height={64} src={svgUrl(ICON_SVG)} />
           <div style={{ fontSize: 32, fontWeight: 600, letterSpacing: -0.5 }}>Scroller</div>
         </div>
 
@@ -51,10 +37,10 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 18, color: "#71717a", fontFamily: "monospace" }}>
-          <div>scroller-psi.vercel.app</div>
+          <div>scroller.tv</div>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <div style={{ display: "block", width: 10, height: 10, borderRadius: 5, background: "#10b981" }} />
-            v0.3.0
+            <div style={{ display: "block", width: 10, height: 10, borderRadius: 5, background: "#6db9de" }} />
+            Flex App Dev
           </div>
         </div>
       </div>

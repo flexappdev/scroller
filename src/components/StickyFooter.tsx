@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { Bookmark, Compass, Dices, Home, UserRound, type LucideIcon } from "lucide-react";
@@ -25,9 +26,11 @@ const ITEMS: Item[] = [
 export default function StickyFooter() {
   const pathname = usePathname();
   const router = useRouter();
+  const [rolling, setRolling] = useState(false);
 
   function refreshHome() {
     if (pathname !== "/") {
+      window.dispatchEvent(new CustomEvent("scroller:opening", { detail: "Home" }));
       router.push("/");
       return;
     }
@@ -40,6 +43,8 @@ export default function StickyFooter() {
       try { navigator.vibrate(20); } catch {}
     }
     window.dispatchEvent(new CustomEvent("scroller:random"));
+    setRolling(true);
+    window.setTimeout(() => setRolling(false), 640);
   }
 
   return (
@@ -58,9 +63,9 @@ export default function StickyFooter() {
               {primary ? (
                 <span
                   className="flex h-11 w-11 -translate-y-1 items-center justify-center rounded-2xl shadow-[0_10px_30px_color-mix(in_oklch,var(--accent)_28%,transparent)] transition-transform group-hover:-translate-y-1.5"
-                  style={{ background: "var(--accent)", color: "#050505" }}
+                  style={{ background: "var(--brand)", color: "#fff" }}
                 >
-                  <Icon className="h-6 w-6" strokeWidth={2.6} />
+                  <Icon className={`h-6 w-6 ${rolling ? "dice-is-rolling" : ""}`} strokeWidth={2.2} />
                 </span>
               ) : (
                 <Icon className="h-5 w-5" strokeWidth={isActive ? 2.6 : 2} />

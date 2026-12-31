@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 
 const base = process.argv[2] ?? "http://localhost:25000";
 const checked = new Set(JSON.parse(readFileSync("data/mediai/checked-topics.json", "utf8")));
-const people = ["Robbie Williams", "Barack Obama", "Kylie Minogue", "Susan Sarandon", "BB-032 — Bad Bunny Marine Biologist", "Murder of James Bulger"];
+const people = ["Robbie Williams", "Barack Obama", "Kylie Minogue", "Susan Sarandon", "BB-032 — Bad Bunny Marine Biologist", "Murder of James Bulger", "Marsha P. Johnson", "Liam Millar", "Mauro Icardi", "Stephen Wilson Jr."];
 for (const name of people) assert.ok(!checked.has(name), `${name} must not be on the checked list`);
 
 const seen = new Set();

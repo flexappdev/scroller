@@ -1,5 +1,6 @@
 "use client";
 
+import SmartImg from "@/components/SmartImg";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ExternalLink, Trash2 } from "lucide-react";
@@ -49,7 +50,7 @@ export default function SavedPageClient() {
       <section className="mt-8 rounded-2xl border p-6 text-center" style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}>
         <p className="font-black">Nothing saved yet.</p>
         <p className="mt-2 text-sm" style={{ color: "var(--foreground-muted)" }}>Tap the bookmark button on any Home card.</p>
-        <Link href="/" className="mt-5 inline-flex rounded-xl px-4 py-3 text-sm font-black text-black" style={{ background: "var(--accent)" }}>
+        <Link href="/" className="mt-5 inline-flex rounded-xl px-4 py-3 text-sm font-black text-white" style={{ background: "var(--brand)", color: "#fff" }}>
           Open random Home
         </Link>
       </section>
@@ -61,13 +62,12 @@ export default function SavedPageClient() {
       {rows.map((row) => (
         <article key={row.id} className="overflow-hidden rounded-2xl border" style={{ borderColor: "var(--border)", background: "var(--surface-soft)" }}>
           {row.imageUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={row.imageUrl} alt="" className="aspect-video w-full object-cover" />
+            <SmartImg src={row.imageUrl} alt="" className="aspect-video w-full object-cover" />
           ) : null}
           <div className="p-4">
             <h2 className="font-black">{row.topic}</h2>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Link href={`/?card=${encodeURIComponent(row.id)}`} className="rounded-lg px-3 py-2 text-xs font-black text-black" style={{ background: "var(--accent)" }}>
+              <Link href={`/?card=${encodeURIComponent(row.id)}`} className="rounded-lg px-3 py-2 text-xs font-black text-white" style={{ background: "var(--brand)", color: "#fff" }}>
                 Open in Home
               </Link>
               <a href={row.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-xs font-bold" style={{ borderColor: "var(--border)" }}>
